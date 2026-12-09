@@ -1,0 +1,2121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Academia U.A. | Verbos, Léxico y Poesía 6º EP (Andalucía)</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Bangers (Estilo Cómic/Anime), Outfit / Plus Jakarta Sans y Lexend (Legibilidad DUA) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Lexend:wght@400;600;700&family=Outfit:wght@500;700;800&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        comic: ['"Bangers"', 'cursive', 'sans-serif'],
+                        display: ['"Outfit"', 'sans-serif'],
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                        dua: ['"Lexend"', 'sans-serif'],
+                    },
+                    colors: {
+                        ua: {
+                            green: '#10b981',
+                            dark: '#0f172a',
+                            gold: '#f59e0b',
+                            red: '#ef4444',
+                            blue: '#2563eb',
+                            paper: '#fefce8'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Estilos personalizados estilo Cómic / My Hero Academia y Accesibilidad DUA */
+        body {
+            background-color: #f1f5f9;
+            background-image: radial-gradient(#cbd5e1 1.2px, transparent 1.2px);
+            background-size: 20px 20px;
+            transition: all 0.3s ease;
+        }
+
+        /* Modo DUA: Lectura Fácil / Alto Contraste */
+        body.dua-mode {
+            font-family: 'Lexend', sans-serif !important;
+            background-color: #ffffff !important;
+            background-image: none !important;
+            color: #000000 !important;
+            letter-spacing: 0.03em;
+            word-spacing: 0.08em;
+            line-height: 1.75;
+        }
+
+        body.dua-mode .comic-border {
+            border-width: 3px;
+            box-shadow: none !important;
+        }
+
+        .comic-border {
+            border: 3px solid #0f172a;
+            box-shadow: 6px 6px 0px #0f172a;
+        }
+
+        .comic-border-sm {
+            border: 2.5px solid #0f172a;
+            box-shadow: 3px 3px 0px #0f172a;
+        }
+
+        .comic-btn {
+            border: 3px solid #0f172a;
+            box-shadow: 4px 4px 0px #0f172a;
+            transition: transform 0.1s ease, box-shadow 0.1s ease;
+        }
+
+        .comic-btn:hover:not(:disabled) {
+            transform: translate(-2px, -2px);
+            box-shadow: 6px 6px 0px #0f172a;
+        }
+
+        .comic-btn:active:not(:disabled) {
+            transform: translate(2px, 2px);
+            box-shadow: 1px 1px 0px #0f172a;
+        }
+
+        .comic-title {
+            letter-spacing: 0.06em;
+            text-shadow: 2px 2px 0px #0f172a;
+        }
+
+        .halftone-bg {
+            background-image: radial-gradient(rgba(15, 23, 42, 0.14) 2px, transparent 2px);
+            background-size: 12px 12px;
+        }
+
+        .diploma-pattern {
+            background-color: #fffbeb;
+            background-image: radial-gradient(#f59e0b 0.8px, transparent 0.8px), radial-gradient(#f59e0b 0.8px, #fffbeb 0.8px);
+            background-size: 24px 24px;
+            background-position: 0 0, 12px 12px;
+        }
+
+        /* Animaciones */
+        @keyframes pulseEnergy {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.04); }
+        }
+        .animate-energy {
+            animation: pulseEnergy 2s infinite ease-in-out;
+        }
+
+        @keyframes popIn {
+            0% { opacity: 0; transform: scale(0.92) translateY(10px); }
+            100% { opacity: 1; transform: scale(1) translateY(0); }
+        }
+        .animate-pop {
+            animation: popIn 0.3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+
+        @keyframes shineBadge {
+            0% { transform: rotate(-3deg) scale(1); }
+            50% { transform: rotate(3deg) scale(1.06); }
+            100% { transform: rotate(-3deg) scale(1); }
+        }
+        .animate-medal {
+            animation: shineBadge 3s infinite ease-in-out;
+        }
+
+        /* Estilos de impresión para el Informe Oficial y el Diploma */
+        @media print {
+            body * {
+                visibility: hidden;
+            }
+            body.printing-report #report-modal,
+            body.printing-report #report-modal * {
+                visibility: visible;
+            }
+            body.printing-report #report-modal {
+                position: absolute;
+                left: 0;
+                top: 0;
+                width: 100%;
+                background: white !important;
+                padding: 0 !important;
+            }
+            body.printing-diploma #diploma-printable,
+            body.printing-diploma #diploma-printable * {
+                visibility: visible;
+            }
+            body.printing-diploma #diploma-printable {
+                position: absolute;
+                left: 0;
+                top: 0;
+                width: 100%;
+                background: #fffbeb !important;
+                padding: 20px !important;
+            }
+            .no-print {
+                display: none !important;
+            }
+            .comic-border, .comic-border-sm {
+                box-shadow: none !important;
+                border: 2px solid #000 !important;
+            }
+        }
+    </style>
+</head>
+<body class="text-slate-900 min-h-screen flex flex-col justify-between selection:bg-amber-300">
+
+    <!-- BARRA SUPERIOR DE HÉROE Y CONTROLES DUA -->
+    <header class="bg-slate-900 text-white border-b-4 border-amber-400 sticky top-0 z-40 shadow-lg">
+        <div class="max-w-6xl mx-auto px-3 sm:px-6 py-2.5 flex flex-wrap items-center justify-between gap-2">
+            <!-- Identidad U.A. -->
+            <div class="flex items-center gap-3 cursor-pointer" onclick="app.goHome()">
+                <!-- Emblema SVG U.A. -->
+                <div class="w-11 h-11 bg-amber-400 rounded-xl border-2 border-white flex items-center justify-center shrink-0 shadow-md">
+                    <svg viewBox="0 0 64 64" class="w-8 h-8" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M10 14V38C10 47.9411 18.0589 56 28 56H36C45.9411 56 54 47.9411 54 38V14" stroke="#0f172a" stroke-width="7" stroke-linecap="round"/>
+                        <path d="M22 46L32 16L42 46" stroke="#ef4444" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M25 36H39" stroke="#ef4444" stroke-width="5" stroke-linecap="round"/>
+                    </svg>
+                </div>
+                <div>
+                    <div class="flex items-center gap-2">
+                        <span class="font-comic text-2xl sm:text-3xl text-amber-400 tracking-wider leading-none">ACADEMIA U.A.</span>
+                        <span class="hidden sm:inline-block bg-emerald-500 text-slate-950 text-xs font-extrabold px-2 py-0.5 rounded-md uppercase">6º EP · Andalucía</span>
+                    </div>
+                    <p class="text-xs text-slate-300 font-medium">Verbos, Léxico y Poesía · ¡Plus Ultra!</p>
+                </div>
+            </div>
+
+            <!-- Herramientas DUA y Estado del Aspirante -->
+            <div class="flex items-center gap-2 sm:gap-3 flex-wrap">
+                <!-- Botón DUA: Lectura Fácil / Alto Contraste -->
+                <button id="btn-dua-mode" onclick="app.toggleDuaMode()" aria-label="Activar o desactivar modo Lectura Fácil DUA"
+                    class="flex items-center gap-1.5 bg-slate-800 hover:bg-slate-700 text-amber-300 border-2 border-amber-400/60 px-3 py-1.5 rounded-xl text-xs sm:text-sm font-bold transition">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/></svg>
+                    <span id="dua-label">DUA: Lectura Fácil</span>
+                </button>
+
+                <!-- Botón DUA: Voz / Narrador -->
+                <button id="btn-tts-toggle" onclick="app.toggleAutoVoice()" aria-label="Activar o desactivar lectura en voz alta"
+                    class="flex items-center gap-1.5 bg-slate-800 hover:bg-slate-700 text-emerald-300 border-2 border-emerald-400/60 px-3 py-1.5 rounded-xl text-xs sm:text-sm font-bold transition">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15.536 8.464a5 5 0 010 7.072m2.828-9.9a9 9 0 010 12.728M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15z"/></svg>
+                    <span id="tts-label">Voz: ON</span>
+                </button>
+
+                <!-- Botón Informe Oficial -->
+                <button onclick="app.openReport()"
+                    class="flex items-center gap-1.5 bg-amber-400 hover:bg-amber-300 text-slate-950 border-2 border-white px-3 py-1.5 rounded-xl text-xs sm:text-sm font-extrabold shadow transition">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+                    <span>Informe LOMLOE</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main id="main-container" class="flex-grow max-w-6xl w-full mx-auto px-4 sm:px-6 py-6 sm:py-8">
+        <!-- Se renderiza dinámicamente mediante JS -->
+    </main>
+
+    <!-- PIE DE PÁGINA CON AUTORÍA Y MARCO NORMATIVO -->
+    <footer class="bg-slate-900 text-slate-300 border-t-4 border-slate-800 py-5 px-4 mt-8">
+        <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
+            <div>
+                <p class="text-sm sm:text-base font-bold text-white">
+                    Creada por <span class="text-amber-400">Carlos H. González Ortega (profesaurio)</span>
+                </p>
+                <p class="text-xs text-slate-400 mt-0.5">
+                    Academia U.A. · Verbos, Léxico y Poesía · Diseño Universal para el Aprendizaje (DUA) · 6º EP (CEIP Andalucía)
+                </p>
+            </div>
+            <div class="flex flex-wrap justify-center gap-2 text-xs">
+                <span class="bg-slate-800 border border-slate-700 px-2.5 py-1 rounded-lg text-emerald-400 font-semibold">Orden 30 de mayo de 2023</span>
+                <span class="bg-slate-800 border border-slate-700 px-2.5 py-1 rounded-lg text-amber-300 font-semibold">Decreto 101/2023</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- MODAL DE INFORME OFICIAL DE EVALUACIÓN COMPETENCIAL -->
+    <div id="report-modal" class="fixed inset-0 bg-slate-950/80 backdrop-blur-sm z-50 hidden overflow-y-auto p-3 sm:p-6">
+        <div class="max-w-5xl mx-auto bg-white rounded-3xl comic-border p-5 sm:p-8 my-4 animate-pop">
+            <!-- Encabezado del Informe -->
+            <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 border-b-4 border-slate-900 pb-4">
+                <div class="flex items-center gap-3">
+                    <div class="w-14 h-14 bg-amber-400 rounded-2xl comic-border-sm flex items-center justify-center shrink-0">
+                        <svg viewBox="0 0 64 64" class="w-10 h-10" fill="none">
+                            <path d="M32 6L39.5 21.5L56.5 24L44.2 36L47.1 53L32 45L16.9 53L19.8 36L7.5 24L24.5 21.5L32 6Z" fill="#ef4444" stroke="#0f172a" stroke-width="4" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <span class="text-xs font-extrabold uppercase tracking-wider text-emerald-700 bg-emerald-100 px-2.5 py-0.5 rounded-md">Consejería de Desarrollo Educativo y F.P. · Andalucía</span>
+                        <h2 class="font-comic text-3xl sm:text-4xl text-slate-900 mt-1">INFORME OFICIAL DE EVALUACIÓN COMPETENCIAL</h2>
+                        <p class="text-xs sm:text-sm text-slate-600 font-semibold">Orden de 30 de mayo de 2023 · 6º Educación Primaria · Lengua Castellana y Literatura</p>
+                    </div>
+                </div>
+                <button onclick="app.closeReport()" class="no-print bg-slate-200 hover:bg-slate-300 text-slate-900 font-extrabold px-4 py-2 rounded-xl comic-border-sm text-sm">
+                    ✕ Cerrar
+                </button>
+            </div>
+
+            <!-- Datos del Aspirante -->
+            <div id="report-student-banner" class="mt-5 bg-slate-100 rounded-2xl p-4 border-2 border-slate-900 flex flex-wrap items-center justify-between gap-4">
+                <!-- Rellenado por JS -->
+            </div>
+
+            <!-- Resumen por Criterios de Evaluación Oficiales (CE 8.1, CE 8.2, CE 9.1, CE 9.2) -->
+            <div class="mt-6">
+                <h3 class="font-extrabold text-lg text-slate-900 mb-3 flex items-center gap-2">
+                    <span class="w-3 h-3 bg-blue-600 rounded-full inline-block"></span>
+                    1. Valoración Oficial por Criterios de Evaluación (Orden de 30 de mayo de 2023)
+                </h3>
+                <div id="report-criteria-cards" class="grid grid-cols-1 md:grid-cols-2 gap-3">
+                    <!-- Rellenado por JS -->
+                </div>
+            </div>
+
+            <!-- Tabla Detallada de Misiones y Saberes Básicos -->
+            <div class="mt-6">
+                <h3 class="font-extrabold text-lg text-slate-900 mb-3 flex items-center gap-2">
+                    <span class="w-3 h-3 bg-emerald-500 rounded-full inline-block"></span>
+                    2. Desglose Detallado por Misiones y Saberes Básicos
+                </h3>
+                <div class="overflow-x-auto rounded-2xl border-2 border-slate-900">
+                    <table class="w-full text-left border-collapse text-xs sm:text-sm">
+                        <thead>
+                            <tr class="bg-slate-900 text-white">
+                                <th class="p-3 font-bold">Misión / Saber Básico</th>
+                                <th class="p-3 font-bold">Competencia y Criterios</th>
+                                <th class="p-3 font-bold text-center">Aciertos</th>
+                                <th class="p-3 font-bold text-center">Calificación LOMLOE</th>
+                                <th class="p-3 font-bold text-center">Mínimos Exigidos</th>
+                            </tr>
+                        </thead>
+                        <tbody id="report-table-body" class="divide-y-2 divide-slate-200">
+                            <!-- Rellenado por JS -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Dictamen Final y Recomendaciones DUA -->
+            <div id="report-verdict" class="mt-6 rounded-2xl p-5 border-2 border-slate-900">
+                <!-- Rellenado por JS -->
+            </div>
+
+            <!-- Pie del Informe con Botones de Acción -->
+            <div class="mt-6 pt-4 border-t-2 border-slate-200 flex flex-col sm:flex-row items-center justify-between gap-4">
+                <p class="text-xs text-slate-600 font-medium">
+                    Creada por <strong>Carlos H. González Ortega (profesaurio)</strong> · Evaluación criterial y formativa DUA.
+                </p>
+                <div class="no-print flex flex-wrap gap-3">
+                    <button onclick="app.downloadReportTxt()" class="comic-btn bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-extrabold px-4 py-2.5 rounded-xl text-sm flex items-center gap-2">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
+                        Descargar Informe (.txt)
+                    </button>
+                    <button onclick="app.printSection('printing-report')" class="comic-btn bg-amber-400 hover:bg-amber-300 text-slate-950 font-extrabold px-4 py-2.5 rounded-xl text-sm flex items-center gap-2">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z"/></svg>
+                        Imprimir / Guardar PDF
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        /**
+         * DEFINICIÓN OFICIAL DE CRITERIOS DE EVALUACIÓN (ORDEN DE 30 DE MAYO DE 2023 - ANDALUCÍA)
+         * 3er Ciclo de Educación Primaria (6º Curso) · Lengua Castellana y Literatura
+         */
+        const OFFICIAL_CRITERIA = {
+            "CE.8.1": {
+                code: "CE.8.1",
+                ce: "Competencia Específica 8",
+                description: "Escuchar y leer de manera acompañada textos literarios adecuados a su edad, que recojan diversidad de autores y autoras, relacionándolos en función de los temas y de aspectos elementales de cada género literario, e interpretándolos, valorándolos y relacionándolos con otras manifestaciones artísticas o culturales de manera progresivamente autónoma."
+            },
+            "CE.8.2": {
+                code: "CE.8.2",
+                ce: "Competencia Específica 8",
+                description: "Producir, de manera progresivamente autónoma, textos sencillos individuales o colectivos con intención literaria, reelaborando con creatividad los modelos dados, en distintos soportes y complementándolos con otros lenguajes artísticos."
+            },
+            "CE.9.1": {
+                code: "CE.9.1",
+                ce: "Competencia Específica 9",
+                description: "Establecer generalizaciones sobre aspectos lingüísticos elementales a partir de la observación, comparación y transformación de palabras y enunciados, prestando especial atención a la existencia de distintos tipos de palabras y sus relaciones (estructura interna, familias léxicas y campos semánticos)."
+            },
+            "CE.9.2": {
+                code: "CE.9.2",
+                ce: "Competencia Específica 9",
+                description: "Revisar y mejorar los textos propios y ajenos y subsanar algunos problemas de comprensión lectora, de manera progresivamente autónoma, a partir de la reflexión metalingüística e interlingüística y usando la terminología básica adecuada (categorías gramaticales y conjugación verbal)."
+            }
+        };
+
+        /**
+         * BASE DE DATOS CURRICULAR Y ACTIVIDADES GAMIFICADAS (70 PREGUNTAS EN 7 MISIONES)
+         * Normativa: Orden de 30 de mayo de 2023 (Andalucía) - 6º Educación Primaria
+         * Autor: Carlos H. González Ortega (profesaurio)
+         */
+        const CURRICULUM_DATA = [
+            {
+                id: "verbo_conjugaciones",
+                title: "Misión 1: El Verbo y las Conjugaciones",
+                heroName: "Izuku Midoriya (Deku) · Impulso Verbal",
+                heroColor: "emerald",
+                badgeBg: "bg-emerald-600",
+                saberCode: "LCL.3.D.2",
+                saberDesc: "El verbo como núcleo del predicado y sus tres conjugaciones: 1ª conjugación (-ar), 2ª conjugación (-er) y 3ª conjugación (-ir).",
+                ceCode: "CE.9",
+                criteriaList: ["CE.9.1", "CE.9.2"],
+                criterioCode: "CE.9.1 / CE.9.2",
+                criterioDesc: "Identificar las formas verbales y clasificarlas según su conjugación (-ar, -er, -ir) utilizando el metalenguaje adecuado para mejorar la expresión.",
+                heroSvg: `<svg viewBox="0 0 120 120" class="w-full h-full">
+                    <circle cx="60" cy="60" r="54" fill="#10b981" stroke="#0f172a" stroke-width="5"/>
+                    <path d="M25 85 L45 35 L60 55 L75 35 L95 85" fill="none" stroke="#fef08a" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+                    <circle cx="60" cy="60" r="42" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-dasharray="6 6"/>
+                    <path d="M38 92 H82" stroke="#0f172a" stroke-width="6" stroke-linecap="round"/>
+                </svg>`,
+                questions: [
+                    {
+                        q: "¿A qué conjugación pertenece el verbo de la oración: «Los aspirantes entrenaron toda la mañana»?",
+                        options: ["1ª conjugación (infinitivo: entrenar)", "2ª conjugación (infinitivo: entrener)", "3ª conjugación (infinitivo: entrenir)", "No es un verbo, es un sustantivo"],
+                        answer: 0,
+                        hint: "Pasa la forma verbal «entrenaron» a su nombre en infinitivo (acabado en -ar, -er o -ir).",
+                        feedback: "¡Correcto! El infinitivo de «entrenaron» es «entrenar», que termina en -ar, por lo tanto pertenece a la 1ª conjugación."
+                    },
+                    {
+                        q: "Identifica la conjugación del verbo en: «All Might protegió a todos los ciudadanos».",
+                        options: ["2ª conjugación (proteger)", "1ª conjugación (protegar)", "3ª conjugación (protegir)", "1ª conjugación (protejar)"],
+                        answer: 0,
+                        hint: "Piensa en el infinitivo del verbo: «proteg-» + ¿-ar, -er o -ir?",
+                        feedback: "El infinitivo es «proteger» (terminado en -er), así que pertenece a la 2ª conjugación."
+                    },
+                    {
+                        q: "¿Cuál de los siguientes verbos pertenece a la 3ª conjugación?",
+                        options: ["Escribir", "Correr", "Saltar", "Vencer"],
+                        answer: 0,
+                        hint: "Los verbos de la 3ª conjugación tienen su infinitivo terminado en -ir.",
+                        feedback: "«Escribir» termina en -ir (3ª conjugación). «Saltar» es de la 1ª (-ar), y «correr» y «vencer» son de la 2ª (-er)."
+                    },
+                    {
+                        q: "En la oración «Nosotros decidimos ayudar a la clase 1-B», ¿de qué conjugación es «decidimos»?",
+                        options: ["3ª conjugación (decidir)", "1ª conjugación (decidar)", "2ª conjugación (decider)", "Es un adjetivo calificativo"],
+                        answer: 0,
+                        hint: "Busca su infinitivo: «decid-» + -ir.",
+                        feedback: "«Decidimos» proviene del infinitivo «decidir» (terminado en -ir), por lo que pertenece a la 3ª conjugación."
+                    },
+                    {
+                        q: "¿A qué conjugación pertenecen los verbos «construir», «salir» y «vivir»?",
+                        options: ["Todos a la 3ª conjugación", "Todos a la 2ª conjugación", "Todos a la 1ª conjugación", "Cada uno a una conjugación distinta"],
+                        answer: 0,
+                        hint: "Fíjate en las dos últimas letras de los tres infinitivos.",
+                        feedback: "Los tres verbos terminan en -ir, por lo que todos pertenecen a la 3ª conjugación."
+                    },
+                    {
+                        q: "En «Todoroki encendió su llama izquierda», ¿qué conjugación tiene el verbo «encendió»?",
+                        options: ["2ª conjugación (encender)", "3ª conjugación (encendir)", "1ª conjugación (encendar)", "2ª conjugación (encendiar)"],
+                        answer: 0,
+                        hint: "El infinitivo de «encendió» es «encender».",
+                        feedback: "Como su infinitivo es «encender» (acabado en -er), pertenece a la 2ª conjugación."
+                    },
+                    {
+                        q: "Señala la serie en la que TODOS los verbos pertenecen a la 1ª conjugación:",
+                        options: ["Saltar, volar, rescatar", "Cantar, beber, subir", "Amar, temer, partir", "Luchar, defender, resistir"],
+                        answer: 0,
+                        hint: "Todos los infinitivos de la serie deben terminar en -ar.",
+                        feedback: "«Saltar», «volar» y «rescatar» acaban en -ar, por lo que todos son de la 1ª conjugación."
+                    },
+                    {
+                        q: "¿De qué conjugación es el verbo «supieron» en: «Pronto supieron la verdad»?",
+                        options: ["2ª conjugación (saber)", "3ª conjugación (supir)", "1ª conjugación (supar)", "2ª conjugación (super)"],
+                        answer: 0,
+                        hint: "Es un verbo irregular: «supieron» viene del verbo «saber».",
+                        feedback: "¡Muy bien! «Supieron» es una forma irregular del verbo «saber» (-er), por tanto pertenece a la 2ª conjugación."
+                    },
+                    {
+                        q: "En «Los héroes acudieron rápido a la llamada», el verbo «acudieron» es de la...",
+                        options: ["3ª conjugación (acudir)", "2ª conjugación (acuder)", "1ª conjugación (acudar)", "3ª conjugación (acudirir)"],
+                        answer: 0,
+                        hint: "Su infinitivo es «acudir».",
+                        feedback: "«Acudieron» viene del infinitivo «acudir» (-ir), así que es de la 3ª conjugación."
+                    },
+                    {
+                        q: "¿Cuál de estas formas verbales pertenece a la 2ª conjugación?",
+                        options: ["Comprendíamos (comprender)", "Estudiábamos (estudiar)", "Compartíamos (compartir)", "Caminábamos (caminar)"],
+                        answer: 0,
+                        hint: "Transforma cada forma verbal a su infinitivo.",
+                        feedback: "«Comprendíamos» viene de «comprender» (-er, 2ª conjugación). «Estudiar» y «caminar» son de la 1ª, y «compartir» de la 3ª."
+                    }
+                ]
+            },
+            {
+                id: "formas_personales",
+                title: "Misión 2: Formas Personales y No Personales",
+                heroName: "Shoto Todoroki · Equilibrio Hielo-Fuego",
+                heroColor: "blue",
+                badgeBg: "bg-blue-600",
+                saberCode: "LCL.3.D.2",
+                saberDesc: "Distinción entre formas verbales personales (indican persona, número, tiempo y modo) y formas no personales (infinitivo, gerundio y participio).",
+                ceCode: "CE.9",
+                criteriaList: ["CE.9.1", "CE.9.2"],
+                criterioCode: "CE.9.1 / CE.9.2",
+                criterioDesc: "Diferenciar las formas personales de las no personales (infinitivo, gerundio y participio) y reconocer su función en la oración.",
+                heroSvg: `<svg viewBox="0 0 120 120" class="w-full h-full">
+                    <circle cx="60" cy="60" r="54" fill="#2563eb" stroke="#0f172a" stroke-width="5"/>
+                    <path d="M60 6 A54 54 0 0 1 60 114 Z" fill="#ef4444"/>
+                    <circle cx="60" cy="60" r="54" fill="none" stroke="#0f172a" stroke-width="5"/>
+                    <path d="M60 18 L48 60 L62 60 L52 102 L76 54 L60 54 Z" fill="#ffffff" stroke="#0f172a" stroke-width="3" stroke-linejoin="round"/>
+                </svg>`,
+                questions: [
+                    {
+                        q: "¿Cuáles son las tres formas NO PERSONALES del verbo?",
+                        options: ["Infinitivo, gerundio y participio", "Presente, pasado y futuro", "Indicativo, subjuntivo e imperativo", "1ª, 2ª y 3ª conjugación"],
+                        answer: 0,
+                        hint: "Se llaman «no personales» porque no expresan qué persona realiza la acción (yo, tú, él...).",
+                        feedback: "Las formas no personales del verbo son el infinitivo (-ar, -er, -ir), el gerundio (-ando, -iendo) y el participio (-ado, -ido)."
+                    },
+                    {
+                        q: "En «Bakugo llegó gritando al campo de entrenamiento», ¿qué forma no personal es «gritando»?",
+                        options: ["Gerundio", "Infinitivo", "Participio", "Forma personal en presente"],
+                        answer: 0,
+                        hint: "Fíjate en su terminación «-ando», que expresa una acción en desarrollo.",
+                        feedback: "«Gritando» es un gerundio (terminado en -ando). No indica persona ni número."
+                    },
+                    {
+                        q: "Identifica la forma no personal en PARTICIPIO en la siguiente lista:",
+                        options: ["Derrotado", "Derrotar", "Derrotando", "Derrotaremos"],
+                        answer: 0,
+                        hint: "Los participios regulares terminan en -ado o -ido.",
+                        feedback: "«Derrotado» es el participio del verbo «derrotar». «Derrotar» es infinitivo, «derrotando» gerundio y «derrotaremos» forma personal."
+                    },
+                    {
+                        q: "¿Cuál de estas palabras es una FORMA PERSONAL del verbo?",
+                        options: ["Saltaremos", "Saltar", "Saltando", "Saltado"],
+                        answer: 0,
+                        hint: "Busca la palabra a la que puedas ponerle delante un pronombre personal (yo, tú, nosotros...).",
+                        feedback: "«Saltaremos» es una forma personal porque indica persona (1ª: nosotros/as), número (plural) y tiempo (futuro)."
+                    },
+                    {
+                        q: "En la frase: «Hemos ganado la prueba gracias al trabajo en equipo», la palabra «ganado» es...",
+                        options: ["Un participio (forma no personal)", "Un gerundio (forma no personal)", "Un infinitivo (forma no personal)", "Un adjetivo demostrativo"],
+                        answer: 0,
+                        hint: "Acompaña al verbo auxiliar «hemos» para formar un tiempo compuesto y acaba en -ado.",
+                        feedback: "«Ganado» es el participio del verbo «ganar». Los tiempos compuestos se forman con «haber» + participio."
+                    },
+                    {
+                        q: "¿Qué tienen en común las formas verbales «correr», «escribiendo» y «vivido»?",
+                        options: ["Todas son formas no personales del verbo", "Todas están en 3ª persona del plural", "Todas pertenecen a la 1ª conjugación", "Todas están en modo imperativo"],
+                        answer: 0,
+                        hint: "Ninguna de las tres lleva delante «yo, tú, él, nosotros, vosotros, ellos».",
+                        feedback: "Las tres son formas no personales: «correr» (infinitivo), «escribiendo» (gerundio) y «vivido» (participio)."
+                    },
+                    {
+                        q: "Señala la oración que contiene un INFINITIVO:",
+                        options: ["Entrenar cada día fortalece tu Don.", "Estábamos entrenando en el patio.", "Hemos entrenado muy duro hoy.", "Mañana entrenaremos juntos."],
+                        answer: 0,
+                        hint: "El infinitivo es el nombre del verbo y termina en -ar, -er o -ir.",
+                        feedback: "«Entrenar» es un infinitivo (forma no personal). En las otras frases aparecen gerundio («entrenando»), participio («entrenado») y forma personal («entrenaremos»)."
+                    },
+                    {
+                        q: "Algunos verbos tienen participios irregulares (acabados en -to, -so, -cho). ¿Cuál es el participio de «escribir»?",
+                        options: ["Escrito", "Escribido", "Escribiendo", "Escribió"],
+                        answer: 0,
+                        hint: "Prueba a decir: «Yo he ______ una carta».",
+                        feedback: "El participio de «escribir» es irregular: «escrito» (no «escribido»)."
+                    },
+                    {
+                        q: "En «Uraraka estaba flotando sobre el estadio», ¿qué tipo de forma verbal es «flotando»?",
+                        options: ["Gerundio (forma no personal)", "Participio (forma no personal)", "Infinitivo (forma no personal)", "Forma personal en futuro"],
+                        answer: 0,
+                        hint: "Termina en -ando y expresa una acción continua.",
+                        feedback: "«Flotando» es el gerundio del verbo «flotar»."
+                    },
+                    {
+                        q: "¿Por qué decimos que «cantaban» es una FORMA PERSONAL?",
+                        options: ["Porque expresa persona (3ª) y número (plural: ellos/as).", "Porque termina en -ar.", "Porque no tiene raíz ni desinencia.", "Porque es un sustantivo propio."],
+                        answer: 0,
+                        hint: "Podemos conjugarla con un pronombre: «Ellos/as cantaban».",
+                        feedback: "«Cantaban» es una forma personal porque informa de la persona (3ª), el número (plural), el tiempo (pretérito imperfecto) y el modo (indicativo)."
+                    }
+                ]
+            },
+            {
+                id: "raiz_desinencia",
+                title: "Misión 3: Raíz y Desinencia Verbal",
+                heroName: "Katsuki Bakugo · Precisión Explosiva",
+                heroColor: "amber",
+                badgeBg: "bg-amber-500",
+                saberCode: "LCL.3.D.1 / LCL.3.D.2",
+                saberDesc: "Estructura interna del verbo: segmentación en raíz o lexema (aporta el significado básico) y desinencias o morfemas flexivos (indican persona, número, tiempo y modo).",
+                ceCode: "CE.9",
+                criteriaList: ["CE.9.1"],
+                criterioCode: "CE.9.1",
+                criterioDesc: "Analizar la estructura morfológica de las formas verbales distinguiendo la raíz de las desinencias para comprender la regularidad e irregularidad verbal.",
+                heroSvg: `<svg viewBox="0 0 120 120" class="w-full h-full">
+                    <circle cx="60" cy="60" r="54" fill="#f59e0b" stroke="#0f172a" stroke-width="5"/>
+                    <polygon points="60,12 72,42 105,35 82,62 102,90 68,80 60,110 52,80 18,90 38,62 15,35 48,42" fill="#ef4444" stroke="#0f172a" stroke-width="4" stroke-linejoin="round"/>
+                    <circle cx="60" cy="60" r="16" fill="#fef08a" stroke="#0f172a" stroke-width="3"/>
+                </svg>`,
+                questions: [
+                    {
+                        q: "¿Cómo se obtiene la RAÍZ de un verbo regular?",
+                        options: ["Quitando la terminación -ar, -er o -ir al infinitivo.", "Quitando la primera letra del verbo.", "Añadiendo -ando al final.", "Buscando su sinónimo en el diccionario."],
+                        answer: 0,
+                        hint: "Por ejemplo, en «salt-ar», si quitas «-ar», te queda «salt-».",
+                        feedback: "La raíz (o lexema) de un verbo regular se obtiene quitando las terminaciones -ar, -er o -ir de su infinitivo."
+                    },
+                    {
+                        q: "En la forma verbal «saltábamos», ¿cuál es la raíz y cuál es la desinencia?",
+                        options: ["Raíz: salt- / Desinencia: -ábamos", "Raíz: salta- / Desinencia: -bamos", "Raíz: saltába- / Desinencia: -mos", "Raíz: sal- / Desinencia: -tábamos"],
+                        answer: 0,
+                        hint: "El infinitivo es «saltar». Quita «-ar» para hallar la raíz.",
+                        feedback: "Al quitar «-ar» a «saltar», obtenemos la raíz «salt-». Todo lo que va detrás («-ábamos») es la desinencia."
+                    },
+                    {
+                        q: "¿Qué información aportan las DESINENCIAS verbales?",
+                        options: ["Persona, número, tiempo y modo", "Solo el significado básico de la acción", "El género (masculino o femenino)", "Si la palabra es aguda, llana o esdrújula"],
+                        answer: 0,
+                        hint: "La raíz aporta el significado; las desinencias aportan los accidentes gramaticales.",
+                        feedback: "Las desinencias son los morfemas flexivos que indican la persona, el número, el tiempo y el modo del verbo."
+                    },
+                    {
+                        q: "Señala la raíz de la forma verbal «escribiremos»:",
+                        options: ["escrib-", "escribi-", "escribire-", "escr-"],
+                        answer: 0,
+                        hint: "El infinitivo es «escribir». Quita «-ir».",
+                        feedback: "Del infinitivo «escribir», al quitar «-ir», queda la raíz «escrib-», y la desinencia es «-iremos»."
+                    },
+                    {
+                        q: "En «temían», la parte «-ían» es...",
+                        options: ["La desinencia verbal", "La raíz o lexema", "Un prefijo", "El infinitivo"],
+                        answer: 0,
+                        hint: "El infinitivo es «temer», así que «tem-» es la raíz.",
+                        feedback: "En «temían» (de «temer»), «tem-» es la raíz y «-ían» es la desinencia que indica 3ª persona del plural del pretérito imperfecto."
+                    },
+                    {
+                        q: "¿Cuál es la raíz común de las formas «cantas», «cantó» y «cantarán»?",
+                        options: ["cant-", "canta-", "can-", "canto-"],
+                        answer: 0,
+                        hint: "Fíjate en las letras que no cambian en ninguna de las tres formas.",
+                        feedback: "La raíz «cant-» se mantiene invariable en toda la conjugación regular de «cantar»."
+                    },
+                    {
+                        q: "Separa correctamente en raíz y desinencia la forma «bebisteis»:",
+                        options: ["beb- (raíz) + -isteis (desinencia)", "bebi- (raíz) + -steis (desinencia)", "bebis- (raíz) + -teis (desinencia)", "be- (raíz) + -bisteis (desinencia)"],
+                        answer: 0,
+                        hint: "El infinitivo es «beber». Retira «-er».",
+                        feedback: "Al quitar «-er» a «beber», la raíz es «beb-» y la desinencia es «-isteis»."
+                    },
+                    {
+                        q: "Un verbo es REGULAR cuando...",
+                        options: ["Mantiene su raíz igual en todas sus formas y toma las desinencias normales.", "Solo tiene formas en singular.", "No tiene infinitivo.", "Cambia completamente su raíz al conjugarse."],
+                        answer: 0,
+                        hint: "Piensa en verbos como «amar», «comer» o «partir» frente a «ir» o «ser».",
+                        feedback: "Los verbos regulares mantienen su raíz intacta en todas las formas y siguen las desinencias modelo de su conjugación."
+                    },
+                    {
+                        q: "¿Qué parte de la palabra aporta el significado principal en «lucharemos»?",
+                        options: ["La raíz: luch-", "La desinencia: -aremos", "La vocal: -a-", "La terminación: -mos"],
+                        answer: 0,
+                        hint: "Es la parte que nos hace pensar en la acción de «luchar».",
+                        feedback: "La raíz «luch-» (de «luchar») contiene el significado léxico fundamental del verbo."
+                    },
+                    {
+                        q: "En «vivieron», ¿cuál es la desinencia?",
+                        options: ["-ieron", "-eron", "-ron", "-vieron"],
+                        answer: 0,
+                        hint: "El infinitivo es «vivir». Quita «viv-».",
+                        feedback: "Como la raíz de «vivir» es «viv-», la desinencia de «vivieron» es «-ieron»."
+                    }
+                ]
+            },
+            {
+                id: "analisis_verbal",
+                title: "Misión 4: Radar de Análisis Verbal",
+                heroName: "Ochaco Uraraka · Gravedad Cero",
+                heroColor: "pink",
+                badgeBg: "bg-pink-600",
+                saberCode: "LCL.3.D.2",
+                saberDesc: "Análisis morfológico completo del verbo: persona (1ª, 2ª, 3ª), número (singular/plural), tiempo (presente, pasado/pretérito, futuro), modo (indicativo, subjuntivo, imperativo) e infinitivo.",
+                ceCode: "CE.9",
+                criteriaList: ["CE.9.1", "CE.9.2"],
+                criterioCode: "CE.9.1 / CE.9.2",
+                criterioDesc: "Analizar morfológicamente formas verbales (persona, número, tiempo, modo e infinitivo) y construir la forma exacta a partir de sus rasgos gramaticales.",
+                heroSvg: `<svg viewBox="0 0 120 120" class="w-full h-full">
+                    <circle cx="60" cy="60" r="54" fill="#db2777" stroke="#0f172a" stroke-width="5"/>
+                    <circle cx="60" cy="60" r="32" fill="none" stroke="#fce7f3" stroke-width="6"/>
+                    <ellipse cx="60" cy="60" rx="46" ry="16" transform="rotate(-25 60 60)" fill="none" stroke="#fef08a" stroke-width="5"/>
+                    <circle cx="60" cy="60" r="10" fill="#ffffff" stroke="#0f172a" stroke-width="3"/>
+                </svg>`,
+                questions: [
+                    // 5 PREGUNTAS DE ANÁLISIS DIRECTO (Dada la forma verbal -> hallar rasgos)
+                    {
+                        q: "[Análisis] Analiza la forma verbal «entrenábamos»:",
+                        options: ["1ª pers. plural, pretérito imperfecto, indicativo, verbo entrenar", "1ª pers. plural, presente, indicativo, verbo entrenar", "3ª pers. plural, pretérito perfecto, subjuntivo, verbo entrenar", "2ª pers. plural, futuro simple, indicativo, verbo entrenar"],
+                        answer: 0,
+                        hint: "Pronombre: «Nosotros/as». Tiempo: acción pasada habitual (-ábamos). Modo: hecho real.",
+                        feedback: "«Entrenábamos» está en 1ª persona del plural (nosotros/as), pretérito imperfecto de indicativo, del verbo «entrenar»."
+                    },
+                    {
+                        q: "[Análisis] ¿Cuál es el análisis correcto de «venceréis»?",
+                        options: ["2ª pers. plural, futuro simple, indicativo, verbo vencer", "2ª pers. singular, presente, indicativo, verbo vencer", "3ª pers. plural, futuro simple, subjuntivo, verbo vencer", "1ª pers. plural, condicional, indicativo, verbo vencer"],
+                        answer: 0,
+                        hint: "Pronombre: «Vosotros/as». Tiempo: acción que ocurrirá después.",
+                        feedback: "«Venceréis» corresponde a la 2ª persona del plural (vosotros/as), futuro simple de indicativo, del verbo «vencer»."
+                    },
+                    {
+                        q: "[Análisis] Analiza el verbo de la orden: «¡Escuchad las instrucciones del profesor!»",
+                        options: ["2ª pers. plural, presente, modo imperativo, verbo escuchar", "3ª pers. plural, pasado, modo indicativo, verbo escuchar", "1ª pers. singular, futuro, modo subjuntivo, verbo escuchar", "2ª pers. singular, presente, modo imperativo, verbo escuchar"],
+                        answer: 0,
+                        hint: "Expresa una orden directa dirigida a «vosotros/as».",
+                        feedback: "«Escuchad» está en 2ª persona del plural (vosotros/as), tiempo presente, modo imperativo (expresa orden), del verbo «escuchar»."
+                    },
+                    {
+                        q: "[Análisis] En «Ojalá ganemos el festival deportivo», analiza la forma «ganemos»:",
+                        options: ["1ª pers. plural, presente, modo subjuntivo, verbo ganar", "1ª pers. plural, presente, modo indicativo, verbo ganar", "3ª pers. plural, futuro, modo imperativo, verbo ganar", "2ª pers. plural, pasado, modo subjuntivo, verbo ganar"],
+                        answer: 0,
+                        hint: "Va detrás de «Ojalá» (expresa un deseo, no un hecho seguro).",
+                        feedback: "Al expresar deseo tras «ojalá», «ganemos» está en modo subjuntivo, presente, 1ª persona del plural, del verbo «ganar»."
+                    },
+                    {
+                        q: "[Análisis] Analiza la forma verbal «escribió»:",
+                        options: ["3ª pers. singular, pretérito perfecto simple, indicativo, verbo escribir", "1ª pers. singular, presente, indicativo, verbo escribir", "3ª pers. plural, pretérito imperfecto, indicativo, verbo escribir", "2ª pers. singular, futuro, subjuntivo, verbo escribir"],
+                        answer: 0,
+                        hint: "Pronombre: «Él o ella». Acción pasada ya terminada.",
+                        feedback: "«Escribió» está en 3ª persona del singular (él/ella), pretérito perfecto simple de indicativo, del verbo «escribir»."
+                    },
+                    // 5 PREGUNTAS INVERSAS (Dados los rasgos -> descubrir el verbo exacto)
+                    {
+                        q: "[Descubrir Verbo] Busca la forma verbal: 1ª persona del singular, presente de indicativo, verbo «proteger».",
+                        options: ["Protejo", "Proteges", "Protegí", "Protegeré"],
+                        answer: 0,
+                        hint: "Pon delante el pronombre «Yo» y piensa en el tiempo «ahora» (hoy).",
+                        feedback: "¡Exacto! Yo «protejo» ahora mismo (1ª persona singular, presente de indicativo de «proteger»)."
+                    },
+                    {
+                        q: "[Descubrir Verbo] Descubre el verbo: 3ª persona del plural, futuro simple de indicativo, verbo «subir».",
+                        options: ["Subirán", "Subieron", "Suben", "Subirían"],
+                        answer: 0,
+                        hint: "Pronombre: «Ellos/as». Tiempo: mañana (futuro).",
+                        feedback: "Ellos/as «subirán» mañana (3ª persona del plural, futuro simple de indicativo del verbo «subir»)."
+                    },
+                    {
+                        q: "[Descubrir Verbo] ¿Qué forma verbal corresponde a: 2ª persona del singular, modo imperativo, verbo «saltar»?",
+                        options: ["¡Salta!", "¡Saltad!", "Saltabas", "Saltará"],
+                        answer: 0,
+                        hint: "Da una orden directa a «tú».",
+                        feedback: "La orden dirigida a «tú» (2ª persona singular del modo imperativo de «saltar») es «¡Salta!»."
+                    },
+                    {
+                        q: "[Descubrir Verbo] Descubre la forma: 3ª persona del singular, pretérito imperfecto de indicativo, verbo «correr».",
+                        options: ["Corría", "Corrió", "Correrá", "Corre"],
+                        answer: 0,
+                        hint: "Pronombre: «Él/ella». Terminación habitual del pasado en -ía.",
+                        feedback: "Él/ella «corría» (3ª persona singular, pretérito imperfecto de indicativo del verbo «correr»)."
+                    },
+                    {
+                        q: "[Descubrir Verbo] Halla la forma exacta: 1ª persona del plural, pretérito perfecto simple de indicativo, verbo «luchar».",
+                        options: ["Luchamos", "Luchábamos", "Lucharemos", "Luchemos"],
+                        answer: 0,
+                        hint: "Pronombre: «Nosotros/as». Acción pasada puntual (ayer nosotros...).",
+                        feedback: "Ayer nosotros «luchamos» (1ª persona del plural, pretérito perfecto simple de indicativo de «luchar»)."
+                    }
+                ]
+            },
+            {
+                id: "familia_palabras",
+                title: "Misión 5: Familia de Palabras",
+                heroName: "Tenya Iida · Linaje Veloz",
+                heroColor: "indigo",
+                badgeBg: "bg-indigo-600",
+                saberCode: "LCL.3.D.1",
+                saberDesc: "Relaciones léxicas: la familia de palabras (conjunto de palabras que comparten la misma raíz o lexema y derivan de una misma palabra primitiva).",
+                ceCode: "CE.9",
+                criteriaList: ["CE.9.1"],
+                criterioCode: "CE.9.1",
+                criterioDesc: "Agrupar y formar familias de palabras identificando la raíz común para ampliar el vocabulario y deducir la ortografía de términos derivados.",
+                heroSvg: `<svg viewBox="0 0 120 120" class="w-full h-full">
+                    <circle cx="60" cy="60" r="54" fill="#4f46e5" stroke="#0f172a" stroke-width="5"/>
+                    <path d="M24 72 H70 L58 52 H96 L76 88 H34 Z" fill="#fef08a" stroke="#0f172a" stroke-width="4" stroke-linejoin="round"/>
+                    <path d="M20 42 H54 M30 30 H64" stroke="#ffffff" stroke-width="5" stroke-linecap="round"/>
+                </svg>`,
+                questions: [
+                    {
+                        q: "¿Qué es una FAMILIA DE PALABRAS?",
+                        options: ["Un grupo de palabras que comparten la misma raíz y tienen relación de significado.", "Palabras que significan exactamente lo mismo pero se escriben distinto.", "Palabras que pertenecen al mismo tema (como muebles o deportes).", "Palabras que rimen al final de un poema."],
+                        answer: 0,
+                        hint: "Por ejemplo: pan, panadero, panadería, empanada (todas comparten la raíz «pan-»).",
+                        feedback: "Una familia de palabras está formada por la palabra primitiva y todas sus derivadas que comparten la misma raíz o lexema."
+                    },
+                    {
+                        q: "¿Cuál de estas palabras NO pertenece a la familia de palabras de «mar»?",
+                        options: ["Martillo", "Marino", "Submarino", "Marea"],
+                        answer: 0,
+                        hint: "Busca la palabra intrusa que no tiene ninguna relación de significado con el océano.",
+                        feedback: "«Martillo» es la intrusa: aunque empieza por m-a-r, no proviene de «mar» ni comparte su significado."
+                    },
+                    {
+                        q: "Selecciona la serie que forma una FAMILIA DE PALABRAS completa:",
+                        options: ["Libro, librería, librero, libreta", "Libro, cuaderno, lápiz, goma", "Leer, estudiar, aprender, aprobar", "Página, portada, capítulo, índice"],
+                        answer: 0,
+                        hint: "Fíjate en cuál de las opciones todas las palabras nacen de la raíz «libr-».",
+                        feedback: "«Libro, librería, librero, libreta» comparten la misma raíz «libr-» y forman una familia de palabras. Las otras opciones son campos semánticos o asociativos."
+                    },
+                    {
+                        q: "¿Cuál es la palabra PRIMITIVA de la que nacen «florero, floristería, florecer y aflorar»?",
+                        options: ["Flor", "Flora", "Florecilla", "Florido"],
+                        answer: 0,
+                        hint: "Es la palabra más corta y simple de la que derivan todas las demás.",
+                        feedback: "«Flor» es la palabra primitiva (simple) de toda esa familia léxica."
+                    },
+                    {
+                        q: "Encuentra la palabra intrusa en la familia de «luz»:",
+                        options: ["Luchar", "Luminoso", "Iluminar", "Contraluz"],
+                        answer: 0,
+                        hint: "Tres palabras se relacionan con la claridad y una con el combate.",
+                        feedback: "«Luchar» no tiene relación con «luz». «Luminoso», «iluminar» y «contraluz» sí pertenecen a su familia."
+                    },
+                    {
+                        q: "¿Qué palabras pertenecen a la familia léxica de «tierra»?",
+                        options: ["Terrestre, aterrizar, subterráneo", "Tierra, planeta, estrella, luna", "Suelo, arena, barro, piedra", "Terremoto, volcán, montaña"],
+                        answer: 0,
+                        hint: "Todas contienen la raíz «terr-» o «tierr-».",
+                        feedback: "«Terrestre», «aterrizar» y «subterráneo» proceden de la misma raíz latina «terr-» (tierra)."
+                    },
+                    {
+                        q: "En la familia de palabras «zapato, zapatero, zapatería, zapatilla», ¿cuál es la raíz común?",
+                        options: ["zapat-", "zap-", "zapa-", "zapato-"],
+                        answer: 0,
+                        hint: "Observa las letras idénticas al principio de las cuatro palabras.",
+                        feedback: "La raíz común de esta familia de palabras es «zapat-»."
+                    },
+                    {
+                        q: "¿Cuál de estas palabras pertenece a la familia de «fuego»?",
+                        options: ["Fogata", "Fugaz", "Fugitivo", "Fuga"],
+                        answer: 0,
+                        hint: "A veces la raíz cambia ligeramente (fueg- / fog-), pero mantiene el significado de lumbre o calor.",
+                        feedback: "«Fogata» (junto con hoguera y fogón) pertenece a la familia de «fuego»."
+                    },
+                    {
+                        q: "Señala la palabra intrusa en la familia de «sol»:",
+                        options: ["Soldado", "Soleado", "Girasol", "Parasol"],
+                        answer: 0,
+                        hint: "Una de ellas es una persona que sirve en el ejército y no tiene relación con el astro rey.",
+                        feedback: "«Soldado» es la intrusa. «Soleado», «girasol» y «parasol» sí derivan de «sol»."
+                    },
+                    {
+                        q: "Conocer la familia de palabras nos ayuda en ortografía porque...",
+                        options: ["Las palabras de la misma familia suelen conservar las mismas letras (b/v, g/j, h).", "Todas las palabras de una familia llevan tilde.", "Todas se escriben con mayúscula inicial.", "Todas tienen el mismo número de sílabas."],
+                        answer: 0,
+                        hint: "Por ejemplo: si sabes que «hielo» va con H, sabes que «deshielo» y «helar» también llevan H.",
+                        feedback: "¡Así es! Saber que «boca» se escribe con B te ayuda a escribir correctamente «bocado», «bocadillo» y «desembocar»."
+                    }
+                ]
+            },
+            {
+                id: "campos_semanticos",
+                title: "Misión 6: Campos Semánticos",
+                heroName: "Momo Yaoyorozu (Creati) · Clasificación",
+                heroColor: "teal",
+                badgeBg: "bg-teal-600",
+                saberCode: "LCL.3.D.1",
+                saberDesc: "Relaciones de significado: el campo semántico (conjunto de palabras de la misma categoría gramatical que comparten un rasgo básico de significado).",
+                ceCode: "CE.9",
+                criteriaList: ["CE.9.1"],
+                criterioCode: "CE.9.1",
+                criterioDesc: "Clasificar palabras en campos semánticos atendiendo a su categoría gramatical y rasgos de significado compartidos.",
+                heroSvg: `<svg viewBox="0 0 120 120" class="w-full h-full">
+                    <circle cx="60" cy="60" r="54" fill="#0d9488" stroke="#0f172a" stroke-width="5"/>
+                    <rect x="28" y="28" width="26" height="26" rx="6" fill="#fef08a" stroke="#0f172a" stroke-width="4"/>
+                    <rect x="66" y="28" width="26" height="26" rx="6" fill="#ffffff" stroke="#0f172a" stroke-width="4"/>
+                    <rect x="28" y="66" width="26" height="26" rx="6" fill="#ffffff" stroke="#0f172a" stroke-width="4"/>
+                    <rect x="66" y="66" width="26" height="26" rx="6" fill="#fef08a" stroke="#0f172a" stroke-width="4"/>
+                </svg>`,
+                questions: [
+                    {
+                        q: "¿Qué es un CAMPO SEMÁNTICO?",
+                        options: ["Un grupo de palabras de la misma categoría gramatical que comparten un significado común.", "Un grupo de palabras que tienen exactamente la misma raíz.", "Un conjunto de versos con rima consonante.", "Palabras que significan lo contrario entre sí."],
+                        answer: 0,
+                        hint: "Por ejemplo: guitarra, piano, flauta y violín (todos son sustantivos y son instrumentos musicales).",
+                        feedback: "Un campo semántico agrupa palabras de la misma clase (por ejemplo, todos sustantivos) relacionadas por un tema o rasgo común."
+                    },
+                    {
+                        q: "¿A qué campo semántico pertenecen «lunes, miércoles, viernes y domingo»?",
+                        options: ["Días de la semana", "Meses del año", "Estaciones del año", "Asignaturas escolares"],
+                        answer: 0,
+                        hint: "Todos son sustantivos que nombran partes de la semana.",
+                        feedback: "Todos pertenecen al campo semántico de los «días de la semana»."
+                    },
+                    {
+                        q: "Encuentra la palabra intrusa en el campo semántico de las HERRAMIENTAS: «martillo, destornillador, alicates, televisor».",
+                        options: ["Televisor", "Martillo", "Destornillador", "Alicates"],
+                        answer: 0,
+                        hint: "Tres sirven para reparar o construir cosas, y uno es un electrodoméstico.",
+                        feedback: "«Televisor» es la palabra intrusa porque pertenece al campo semántico de los electrodomésticos, no de las herramientas."
+                    },
+                    {
+                        q: "¿Cuál de estas palabras completa el campo semántico de los SENTIMIENTOS / EMOCIONES: «alegría, tristeza, miedo, ________»?",
+                        options: ["Valentía (o ilusión)", "Correr", "Azul", "Montaña"],
+                        answer: 0,
+                        hint: "Debe ser un sustantivo que nombre un estado de ánimo o emoción.",
+                        feedback: "«Valentía» (o ilusión) es un sustantivo que pertenece al mismo campo semántico de las emociones y sentimientos."
+                    },
+                    {
+                        q: "Observa: «fútbol, baloncesto, natación, atletismo». ¿Cuál es su campo semántico?",
+                        options: ["Deportes", "Muebles", "Profesiones", "Prendas de vestir"],
+                        answer: 0,
+                        hint: "Todos son actividades físicas o competiciones deportivas.",
+                        feedback: "Pertenecen al campo semántico de los «deportes»."
+                    },
+                    {
+                        q: "¿En qué se diferencia un CAMPO SEMÁNTICO de una FAMILIA DE PALABRAS?",
+                        options: ["En el campo semántico las palabras no comparten raíz, sino un tema común.", "No hay ninguna diferencia, son exactamente lo mismo.", "El campo semántico solo tiene verbos y la familia solo adjetivos.", "La familia de palabras tiene palabras de distintos idiomas."],
+                        answer: 0,
+                        hint: "Compara «rosa, clavel, margarita» (campo semántico) con «flor, florero, florista» (familia de palabras).",
+                        feedback: "¡Excelente distinción! En un campo semántico (rosa, clavel, tulipán) las palabras tienen raíces distintas pero significado común; en una familia (flor, florero) comparten la misma raíz."
+                    },
+                    {
+                        q: "Señala el intruso en este campo semántico: «rojo, verde, amarillo, triángulo, azul».",
+                        options: ["Triángulo", "Amarillo", "Verde", "Azul"],
+                        answer: 0,
+                        hint: "Cuatro son colores y uno es una figura geométrica.",
+                        feedback: "«Triángulo» pertenece al campo semántico de las figuras geométricas, mientras que los demás son colores."
+                    },
+                    {
+                        q: "¿Qué grupo de palabras forma el campo semántico de los MEDIOS DE TRANSPORTE?",
+                        options: ["Tren, autobús, avión, barco", "Viajar, conducir, volar, navegar", "Carretera, semáforo, conductor, billete", "Rueda, motor, volante, freno"],
+                        answer: 0,
+                        hint: "Recuerda que todas las palabras de un campo semántico deben tener la misma categoría gramatical (aquí, sustantivos de vehículos).",
+                        feedback: "«Tren, autobús, avión, barco» son todos sustantivos que designan vehículos o medios de transporte."
+                    },
+                    {
+                        q: "«Médico, bombero, docente, arquitecta» pertenecen al campo semántico de...",
+                        options: ["Las profesiones u oficios", "Los lugares de la ciudad", "Los medios de comunicación", "Los animales vertebrados"],
+                        answer: 0,
+                        hint: "Todas son ocupaciones laborales de las personas.",
+                        feedback: "Pertenecen al campo semántico de las «profesiones»."
+                    },
+                    {
+                        q: "¿Cuál de estas palabras pertenece al campo semántico de los ÁRBOLES?",
+                        options: ["Olivo", "Amapola", "Trigo", "Helecho"],
+                        answer: 0,
+                        hint: "Es un árbol típico de Andalucía que nos da las aceitunas.",
+                        feedback: "El «olivo» es un árbol (como el pino, el encinar o el almendro). La amapola es una flor silvestre y el trigo un cereal."
+                    }
+                ]
+            },
+            {
+                id: "figuras_literarias",
+                title: "Misión 7: Figuras Literarias en Poesía",
+                heroName: "Kyoka Jiro · Sinfonía Poética",
+                heroColor: "purple",
+                badgeBg: "bg-purple-600",
+                saberCode: "LCL.3.C.3",
+                saberDesc: "Recursos literarios en textos poéticos: identificación e interpretación de metáfora, hipérbole, comparación (símil), personificación, aliteración y repetición.",
+                ceCode: "CE.8",
+                criteriaList: ["CE.8.1", "CE.8.2"],
+                criterioCode: "CE.8.1 / CE.8.2",
+                criterioDesc: "Reconocer e interpretar figuras literarias en poemas (metáfora, hipérbole, comparación, personificación, aliteración y repetición) valorando su expresividad.",
+                heroSvg: `<svg viewBox="0 0 120 120" class="w-full h-full">
+                    <circle cx="60" cy="60" r="54" fill="#9333ea" stroke="#0f172a" stroke-width="5"/>
+                    <path d="M22 60 Q35 25, 48 60 T74 60 T98 60" fill="none" stroke="#fef08a" stroke-width="7" stroke-linecap="round"/>
+                    <path d="M22 76 Q35 45, 48 76 T74 76 T98 76" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/>
+                    <circle cx="22" cy="60" r="6" fill="#0f172a"/>
+                    <circle cx="98" cy="60" r="6" fill="#0f172a"/>
+                </svg>`,
+                questions: [
+                    {
+                        q: "Lee este verso: «Sus ojos son dos luceros que iluminan la noche». ¿Qué figura literaria identifica un elemento real (ojos) con uno imaginario (luceros) SIN usar la palabra «como»?",
+                        options: ["Metáfora", "Comparación (símil)", "Hipérbole", "Aliteración"],
+                        answer: 0,
+                        hint: "No dice «son como dos luceros», sino directamente «son dos luceros».",
+                        feedback: "¡Muy bien! Es una metáfora porque identifica directamente los ojos con dos luceros sin emplear nexos comparativos."
+                    },
+                    {
+                        q: "Observa el verso: «All Might es fuerte como un roble milenario». ¿Qué figura literaria aparece?",
+                        options: ["Comparación o símil", "Metáfora pura", "Personificación", "Repetición"],
+                        answer: 0,
+                        hint: "Fíjate en la palabra clave «como» que relaciona dos elementos.",
+                        feedback: "Es una comparación (o símil) porque relaciona dos elementos (All Might y un roble) utilizando el nexo «como»."
+                    },
+                    {
+                        q: "En el verso: «El viento cantaba canciones de cuna entre los árboles», ¿qué figura literaria da cualidades humanas al viento?",
+                        options: ["Personificación", "Hipérbole", "Aliteración", "Metáfora"],
+                        answer: 0,
+                        hint: "Cantar canciones de cuna es una acción propia de las personas, atribuida aquí al viento.",
+                        feedback: "Es una personificación (o prosopopeya) porque atribuye una acción humana («cantar») a un fenómeno natural («el viento»)."
+                    },
+                    {
+                        q: "Lee estos versos: «Te llamé un millón de veces y lloré un río de lágrimas». ¿Qué figura literaria consiste en exagerar la realidad?",
+                        options: ["Hipérbole", "Aliteración", "Comparación", "Personificación"],
+                        answer: 0,
+                        hint: "Nadie puede llamar literalmente un millón de veces ni llorar un río entero.",
+                        feedback: "La hipérbole consiste en exagerar de forma intencionada una acción o cualidad para darle mayor fuerza expresiva."
+                    },
+                    {
+                        q: "«En el silencio solo se escuchaba / un susurro de abejas que sonaba» (Garcilaso de la Vega). La repetición del sonido /s/ es...",
+                        options: ["Aliteración", "Repetición de palabras", "Hipérbole", "Personificación"],
+                        answer: 0,
+                        hint: "Se repite muchas veces la consonante «s» para imitar el zumbido.",
+                        feedback: "Es una aliteración: repetición del sonido /s/ para producir un efecto sonoro que imita el susurro de las abejas."
+                    },
+                    {
+                        q: "Lee: «Verde que te quiero verde. / Verde viento. Verdes ramas» (Federico García Lorca). ¿Qué figura destaca al reiterar la palabra «verde»?",
+                        options: ["Repetición", "Hipérbole", "Comparación", "Metáfora"],
+                        answer: 0,
+                        hint: "Una misma palabra aparece varias veces en los versos para dar ritmo e intensidad.",
+                        feedback: "Lorca emplea la repetición de la palabra «verde» para dotar al poema de musicalidad y fuerza poética."
+                    },
+                    {
+                        q: "Identifica la figura literaria en: «Las perlas de tu boca brillan al sonreír».",
+                        options: ["Metáfora (perlas = dientes)", "Comparación (usa «como»)", "Aliteración", "Personificación"],
+                        answer: 0,
+                        hint: "La palabra «perlas» sustituye directamente a los dientes blancos.",
+                        feedback: "Es una metáfora en la que «perlas» sustituye al término real «dientes» por su color blanco y brillo."
+                    },
+                    {
+                        q: "¿Qué figura literaria hay en: «La luna nos sonreía desde lo alto del cielo»?",
+                        options: ["Personificación", "Hipérbole", "Aliteración", "Comparación"],
+                        answer: 0,
+                        hint: "Sonreír es un gesto humano aplicado a un astro (la luna).",
+                        feedback: "Es una personificación porque se atribuye a la luna una cualidad humana («sonreír»)."
+                    },
+                    {
+                        q: "En el verso «Corría tan rápido como un rayo en la tormenta», encontramos...",
+                        options: ["Una comparación o símil", "Una metáfora", "Una repetición", "Una aliteración"],
+                        answer: 0,
+                        hint: "Observa la estructura «tan... como...».",
+                        feedback: "Es una comparación o símil que relaciona la velocidad de correr con un rayo mediante «tan... como»."
+                    },
+                    {
+                        q: "¿Qué figura literaria se emplea en: «Era un hombre a una nariz pegado, / era una nariz superlativa» (Francisco de Quevedo)?",
+                        options: ["Hipérbole (exageración) y repetición («era...»)", "Aliteración del sonido /s/", "Comparación con «parece»", "Personificación de un objeto"],
+                        answer: 0,
+                        hint: "Quevedo exagera de forma burlesca el tamaño de una nariz.",
+                        feedback: "¡Magistral! Quevedo utiliza una hipérbole (exageración extrema de una nariz) acompañada de la repetición de «era»."
+                    }
+                ]
+            }
+        ];
+
+        /**
+         * CONTROLADOR PRINCIPAL DE LA APLICACIÓN (POO limpia y modular)
+         */
+        class AcademiaUAApp {
+            constructor() {
+                this.state = {
+                    studentName: "",
+                    studentGroup: "6º Primaria",
+                    duaMode: false,
+                    autoVoice: true,
+                    currentView: "welcome", // welcome | dashboard | quiz | module_summary
+                    activeModuleIndex: null,
+                    currentQuestionIndex: 0,
+                    shuffledOptions: [],
+                    selectedOption: null,
+                    showHint: false,
+                    results: {}
+                };
+
+                CURRICULUM_DATA.forEach(mod => {
+                    this.state.results[mod.id] = {
+                        answered: 0,
+                        correct: 0,
+                        completed: false,
+                        answersLog: {}
+                    };
+                });
+
+                this.loadFromStorage();
+                this.render();
+            }
+
+            saveToStorage() {
+                try {
+                    localStorage.setItem("academia_ua_6pri_verbos_v2", JSON.stringify({
+                        studentName: this.state.studentName,
+                        studentGroup: this.state.studentGroup,
+                        duaMode: this.state.duaMode,
+                        autoVoice: this.state.autoVoice,
+                        results: this.state.results
+                    }));
+                } catch (e) {
+                    console.warn("No se pudo guardar el progreso en localStorage.");
+                }
+            }
+
+            loadFromStorage() {
+                try {
+                    const saved = localStorage.getItem("academia_ua_6pri_verbos_v2");
+                    if (saved) {
+                        const parsed = JSON.parse(saved);
+                        this.state.studentName = parsed.studentName || "";
+                        this.state.studentGroup = parsed.studentGroup || "6º Primaria";
+                        this.state.duaMode = !!parsed.duaMode;
+                        this.state.autoVoice = parsed.autoVoice !== undefined ? parsed.autoVoice : true;
+                        if (parsed.results) {
+                            CURRICULUM_DATA.forEach(mod => {
+                                if (parsed.results[mod.id]) {
+                                    this.state.results[mod.id] = parsed.results[mod.id];
+                                }
+                            });
+                        }
+                        if (this.state.studentName) {
+                            this.state.currentView = "dashboard";
+                        }
+                    }
+                } catch (e) {
+                    console.warn("Error leyendo almacenamiento local.");
+                }
+                this.applyDuaStyles();
+            }
+
+            // Síntesis de voz DUA (Web Speech API en Español)
+            speak(text, force = false) {
+                if (!this.state.autoVoice && !force) return;
+                if (!("speechSynthesis" in window)) return;
+                try {
+                    window.speechSynthesis.cancel();
+                    const cleanText = text.replace(/[«»]/g, '"').replace(/[^\w\sáéíóúÁÉÍÓÚñÑüÜ.,;:¿?¡!()-/]/g, '');
+                    const utterance = new SpeechSynthesisUtterance(cleanText);
+                    utterance.lang = "es-ES";
+                    utterance.rate = this.state.duaMode ? 0.90 : 1.02;
+                    utterance.pitch = 1.05;
+                    window.speechSynthesis.speak(utterance);
+                } catch (err) {
+                    console.warn("Síntesis de voz no disponible:", err);
+                }
+            }
+
+            toggleDuaMode() {
+                this.state.duaMode = !this.state.duaMode;
+                this.applyDuaStyles();
+                this.saveToStorage();
+                this.render();
+            }
+
+            applyDuaStyles() {
+                const body = document.body;
+                const label = document.getElementById("dua-label");
+                if (this.state.duaMode) {
+                    body.classList.add("dua-mode");
+                    if (label) label.textContent = "DUA: Activado ✓";
+                } else {
+                    body.classList.remove("dua-mode");
+                    if (label) label.textContent = "DUA: Lectura Fácil";
+                }
+
+                const ttsLabel = document.getElementById("tts-label");
+                if (ttsLabel) {
+                    ttsLabel.textContent = this.state.autoVoice ? "Voz: ON" : "Voz: OFF";
+                }
+            }
+
+            toggleAutoVoice() {
+                this.state.autoVoice = !this.state.autoVoice;
+                this.applyDuaStyles();
+                this.saveToStorage();
+                if (this.state.autoVoice) {
+                    this.speak("Lectura en voz alta activada.", true);
+                } else if ("speechSynthesis" in window) {
+                    window.speechSynthesis.cancel();
+                }
+            }
+
+            goHome() {
+                if ("speechSynthesis" in window) window.speechSynthesis.cancel();
+                this.state.currentView = this.state.studentName ? "dashboard" : "welcome";
+                this.render();
+            }
+
+            startAcademy(e) {
+                if (e) e.preventDefault();
+                const nameInput = document.getElementById("input-hero-name");
+                const groupInput = document.getElementById("input-hero-group");
+                const nameVal = nameInput ? nameInput.value.trim() : "";
+                if (!nameVal) {
+                    this.showInlineToast("Por favor, escribe tu nombre de aspirante a héroe o heroína para comenzar.");
+                    return;
+                }
+                this.state.studentName = nameVal;
+                this.state.studentGroup = groupInput ? groupInput.value.trim() || "6º Primaria" : "6º Primaria";
+                this.state.currentView = "dashboard";
+                this.saveToStorage();
+                this.speak(`¡Bienvenido a la Academia U.A., ${this.state.studentName}! Elige una de las siete misiones de entrenamiento. ¡Plus Ultra!`);
+                this.render();
+            }
+
+            showInlineToast(msg) {
+                const toast = document.getElementById("inline-toast");
+                if (toast) {
+                    toast.textContent = msg;
+                    toast.classList.remove("hidden");
+                }
+            }
+
+            resetAllProgress() {
+                const btn = document.getElementById("btn-reset-confirm");
+                if (btn && btn.dataset.armed !== "true") {
+                    btn.dataset.armed = "true";
+                    btn.textContent = "¿Seguro? Pulsa de nuevo para borrar";
+                    btn.classList.replace("bg-slate-200", "bg-red-600");
+                    btn.classList.add("text-white");
+                    setTimeout(() => {
+                        if (btn) {
+                            btn.dataset.armed = "false";
+                            btn.textContent = "Reiniciar entrenamiento";
+                            btn.classList.replace("bg-red-600", "bg-slate-200");
+                            btn.classList.remove("text-white");
+                        }
+                    }, 4000);
+                    return;
+                }
+
+                CURRICULUM_DATA.forEach(mod => {
+                    this.state.results[mod.id] = {
+                        answered: 0,
+                        correct: 0,
+                        completed: false,
+                        answersLog: {}
+                    };
+                });
+                this.saveToStorage();
+                this.render();
+            }
+
+            startModule(moduleIdx) {
+                this.state.activeModuleIndex = moduleIdx;
+                this.state.currentQuestionIndex = 0;
+                this.state.selectedOption = null;
+                this.state.showHint = false;
+                this.prepareQuestion();
+                this.state.currentView = "quiz";
+                this.render();
+            }
+
+            prepareQuestion() {
+                const mod = CURRICULUM_DATA[this.state.activeModuleIndex];
+                const qObj = mod.questions[this.state.currentQuestionIndex];
+                const indexed = qObj.options.map((text, idx) => ({
+                    text,
+                    isCorrect: idx === qObj.answer
+                }));
+                // Barajado aleatorio Fisher-Yates
+                for (let i = indexed.length - 1; i > 0; i--) {
+                    const j = Math.floor(Math.random() * (i + 1));
+                    [indexed[i], indexed[j]] = [indexed[j], indexed[i]];
+                }
+                this.state.shuffledOptions = indexed;
+                this.state.selectedOption = null;
+                this.state.showHint = false;
+
+                setTimeout(() => {
+                    this.speak(`Reto ${this.state.currentQuestionIndex + 1}. ${qObj.q}`);
+                }, 200);
+            }
+
+            toggleHint() {
+                this.state.showHint = !this.state.showHint;
+                const mod = CURRICULUM_DATA[this.state.activeModuleIndex];
+                const qObj = mod.questions[this.state.currentQuestionIndex];
+                if (this.state.showHint) {
+                    this.speak(`Pista táctica: ${qObj.hint}`);
+                }
+                this.render();
+            }
+
+            selectAnswer(shuffledIdx) {
+                if (this.state.selectedOption !== null) return;
+
+                this.state.selectedOption = shuffledIdx;
+                const chosen = this.state.shuffledOptions[shuffledIdx];
+                const mod = CURRICULUM_DATA[this.state.activeModuleIndex];
+                const qObj = mod.questions[this.state.currentQuestionIndex];
+                const modRes = this.state.results[mod.id];
+
+                modRes.answersLog[this.state.currentQuestionIndex] = chosen.isCorrect;
+                const keys = Object.keys(modRes.answersLog);
+                modRes.answered = keys.length;
+                modRes.correct = keys.filter(k => modRes.answersLog[k] === true).length;
+                if (modRes.answered >= mod.questions.length) {
+                    modRes.completed = true;
+                }
+
+                this.saveToStorage();
+
+                if (chosen.isCorrect) {
+                    this.speak(`¡Golpe Plus Ultra, ${this.state.studentName}! Respuesta correcta. ${qObj.feedback}`);
+                } else {
+                    this.speak(`¡Revisa esta explicación! ${qObj.feedback}`);
+                }
+
+                this.render();
+            }
+
+            nextQuestion() {
+                const mod = CURRICULUM_DATA[this.state.activeModuleIndex];
+                if (this.state.currentQuestionIndex + 1 < mod.questions.length) {
+                    this.state.currentQuestionIndex++;
+                    this.prepareQuestion();
+                    this.render();
+                } else {
+                    this.state.currentView = "module_summary";
+                    const modRes = this.state.results[mod.id];
+                    const pct = Math.round((modRes.correct / mod.questions.length) * 100);
+                    if (pct >= 50) {
+                        this.speak(`¡Enhorabuena, ${this.state.studentName}! Has superado la ${mod.title} con ${modRes.correct} de ${mod.questions.length} aciertos y has obtenido tu Diploma Oficial de Héroe.`);
+                    } else {
+                        this.speak(`Has finalizado el entrenamiento con ${modRes.correct} de ${mod.questions.length} aciertos. Necesitas al menos 5 aciertos para obtener el Diploma. ¡Vuelve a intentarlo!`);
+                    }
+                    this.render();
+                }
+            }
+
+            // Impresión selectiva (Informe o Diploma)
+            printSection(modeClass) {
+                document.body.classList.remove("printing-report", "printing-diploma");
+                document.body.classList.add(modeClass);
+                window.print();
+                setTimeout(() => {
+                    document.body.classList.remove(modeClass);
+                }, 500);
+            }
+
+            // Descargar Diploma en formato texto/certificado
+            downloadDiplomaTxt(moduleIdx) {
+                const mod = CURRICULUM_DATA[moduleIdx];
+                const res = this.state.results[mod.id];
+                const grade = this.getLomloeGrade(res.correct, mod.questions.length);
+                const today = new Date().toLocaleDateString("es-ES", { year: "numeric", month: "long", day: "numeric" });
+
+                const lines = [
+                    "**********************************************************************",
+                    "        ACADEMIA U.A. · DIPLOMA OFICIAL DE MISIÓN SUPERADA",
+                    "      CEIP de Andalucía · 6º Curso de Educación Primaria",
+                    "**********************************************************************",
+                    "",
+                    `Se concede el presente DIPLOMA DE HÉROE / HEROÍNA a:`,
+                    `>>> ${this.state.studentName.toUpperCase()} (${this.state.studentGroup}) <<<`,
+                    "",
+                    `Por haber superado con éxito el entrenamiento:`,
+                    `MISIÓN: ${mod.title}`,
+                    `Héroe Instructor: ${mod.heroName}`,
+                    "",
+                    `MARCO CURRICULAR (Orden de 30 de mayo de 2023 - Andalucía):`,
+                    `- Saber Básico (${mod.saberCode}): ${mod.saberDesc}`,
+                    `- Competencia y Criterios: ${mod.ceCode} (${mod.criterioCode})`,
+                    "",
+                    `RESULTADOS OBTENIDOS:`,
+                    `- Puntuación: ${res.correct} de ${mod.questions.length} aciertos (${Math.round(grade.pct)}%)`,
+                    `- Calificación Cualitativa LOMLOE: ${grade.label}`,
+                    `- Estado de Mínimos Exigidos: SUPERADO (¡PLUS ULTRA!)`,
+                    "",
+                    `Fecha de expedición: ${today}`,
+                    `Creada por Carlos H. González Ortega (profesaurio)`,
+                    "**********************************************************************"
+                ];
+
+                const blob = new Blob([lines.join("\n")], { type: "text/plain;charset=utf-8" });
+                const url = URL.createObjectURL(blob);
+                const a = document.createElement("a");
+                a.href = url;
+                a.download = `Diploma_UA_${mod.id}_${(this.state.studentName || "Heroe").replace(/\s+/g, "_")}.txt`;
+                document.body.appendChild(a);
+                a.click();
+                document.body.removeChild(a);
+                URL.revokeObjectURL(url);
+            }
+
+            // Cálculos de evaluación LOMLOE (Orden 30 de mayo de 2023)
+            getLomloeGrade(correct, total) {
+                const pct = total > 0 ? (correct / total) * 100 : 0;
+                if (pct >= 90) return { label: "Sobresaliente (SB)", passed: true, color: "bg-emerald-100 text-emerald-900 border-emerald-500", pct };
+                if (pct >= 70) return { label: "Notable (NT)", passed: true, color: "bg-blue-100 text-blue-900 border-blue-500", pct };
+                if (pct >= 60) return { label: "Bien (BI)", passed: true, color: "bg-amber-100 text-amber-900 border-amber-500", pct };
+                if (pct >= 50) return { label: "Suficiente (SU)", passed: true, color: "bg-lime-100 text-lime-900 border-lime-500", pct };
+                return { label: "Insuficiente (IN)", passed: false, color: "bg-rose-100 text-rose-900 border-rose-500", pct };
+            }
+
+            // Calcular puntuación agregada por cada Criterio Oficial (CE.8.1, CE.8.2, CE.9.1, CE.9.2)
+            computeCriteriaBreakdown() {
+                const stats = {};
+                Object.keys(OFFICIAL_CRITERIA).forEach(code => {
+                    stats[code] = {
+                        ...OFFICIAL_CRITERIA[code],
+                        totalQuestions: 0,
+                        totalCorrect: 0,
+                        totalAnswered: 0
+                    };
+                });
+
+                CURRICULUM_DATA.forEach(mod => {
+                    const res = this.state.results[mod.id];
+                    mod.criteriaList.forEach(cCode => {
+                        if (stats[cCode]) {
+                            stats[cCode].totalQuestions += mod.questions.length;
+                            stats[cCode].totalCorrect += res.correct;
+                            stats[cCode].totalAnswered += res.answered;
+                        }
+                    });
+                });
+
+                return Object.values(stats);
+            }
+
+            openReport() {
+                const modal = document.getElementById("report-modal");
+                const banner = document.getElementById("report-student-banner");
+                const criteriaCards = document.getElementById("report-criteria-cards");
+                const tbody = document.getElementById("report-table-body");
+                const verdict = document.getElementById("report-verdict");
+
+                // 1. Renderizar tarjetas de Criterios de Evaluación Oficiales (CE 8.1, 8.2, 9.1, 9.2)
+                const criteriaBreakdown = this.computeCriteriaBreakdown();
+                let passedOfficialCriteria = 0;
+
+                criteriaCards.innerHTML = criteriaBreakdown.map(crit => {
+                    const grade = this.getLomloeGrade(crit.totalCorrect, crit.totalQuestions);
+                    if (grade.passed && crit.totalAnswered > 0) passedOfficialCriteria++;
+
+                    return `
+                        <div class="rounded-2xl p-4 border-2 border-slate-900 ${crit.totalAnswered === 0 ? 'bg-slate-50' : grade.passed ? 'bg-emerald-50/70' : 'bg-rose-50/70'}">
+                            <div class="flex items-center justify-between gap-2 mb-1.5">
+                                <span class="font-extrabold text-sm text-blue-900 bg-blue-100 px-2.5 py-0.5 rounded-lg border border-blue-300">
+                                    ${crit.code} · ${crit.ce}
+                                </span>
+                                ${crit.totalAnswered === 0
+                                    ? `<span class="text-xs font-bold text-slate-500 bg-slate-200 px-2.5 py-0.5 rounded-full">Sin evaluar</span>`
+                                    : grade.passed
+                                        ? `<span class="text-xs font-extrabold text-white bg-emerald-600 px-2.5 py-0.5 rounded-full">✓ SUPERA (${Math.round(grade.pct)}%)</span>`
+                                        : `<span class="text-xs font-extrabold text-white bg-rose-600 px-2.5 py-0.5 rounded-full">✕ NO SUPERA (${Math.round(grade.pct)}%)</span>`
+                                }
+                            </div>
+                            <p class="text-xs text-slate-700 leading-snug mb-2">${crit.description}</p>
+                            <div class="flex items-center justify-between text-xs font-bold pt-2 border-t border-slate-300">
+                                <span>Aciertos asociados: ${crit.totalCorrect}/${crit.totalQuestions}</span>
+                                <span class="px-2 py-0.5 rounded border ${crit.totalAnswered === 0 ? 'bg-white text-slate-500 border-slate-300' : grade.color}">
+                                    ${crit.totalAnswered === 0 ? 'Pendiente' : grade.label}
+                                </span>
+                            </div>
+                        </div>
+                    `;
+                }).join("");
+
+                // 2. Renderizar tabla de misiones
+                let totalQuestions = 0;
+                let totalCorrect = 0;
+                let totalAnswered = 0;
+                let passedMissionsCount = 0;
+
+                tbody.innerHTML = CURRICULUM_DATA.map(mod => {
+                    const res = this.state.results[mod.id];
+                    const qCount = mod.questions.length;
+                    totalQuestions += qCount;
+                    totalCorrect += res.correct;
+                    totalAnswered += res.answered;
+
+                    const grade = this.getLomloeGrade(res.correct, qCount);
+                    if (grade.passed && res.answered > 0) passedMissionsCount++;
+
+                    return `
+                        <tr class="hover:bg-slate-50">
+                            <td class="p-3 align-top">
+                                <p class="font-extrabold text-slate-900">${mod.title}</p>
+                                <span class="inline-block mt-1 text-xs font-bold bg-slate-200 text-slate-800 px-2 py-0.5 rounded">${mod.saberCode}</span>
+                                <p class="text-xs text-slate-600 mt-1">${mod.saberDesc}</p>
+                            </td>
+                            <td class="p-3 align-top">
+                                <p class="font-bold text-blue-800">${mod.ceCode} · ${mod.criterioCode}</p>
+                                <p class="text-xs text-slate-600 mt-1">${mod.criterioDesc}</p>
+                            </td>
+                            <td class="p-3 text-center align-middle">
+                                <span class="font-extrabold text-base text-slate-900">${res.correct}/${qCount}</span>
+                                <p class="text-xs text-slate-500">(${Math.round(grade.pct)}%)</p>
+                                <p class="text-[11px] text-slate-400 mt-0.5">${res.answered}/${qCount} realizadas</p>
+                            </td>
+                            <td class="p-3 text-center align-middle">
+                                <span class="inline-block px-2.5 py-1 rounded-lg border font-bold text-xs ${res.answered === 0 ? 'bg-slate-100 text-slate-500 border-slate-300' : grade.color}">
+                                    ${res.answered === 0 ? "Sin evaluar" : grade.label}
+                                </span>
+                            </td>
+                            <td class="p-3 text-center align-middle">
+                                ${res.answered === 0 
+                                    ? `<span class="text-xs font-semibold text-slate-400">Pendiente</span>`
+                                    : grade.passed 
+                                        ? `<span class="inline-flex items-center gap-1 bg-emerald-600 text-white font-extrabold text-xs px-2.5 py-1 rounded-full">✓ SUPERA (≥50%)</span>`
+                                        : `<span class="inline-flex items-center gap-1 bg-rose-600 text-white font-extrabold text-xs px-2.5 py-1 rounded-full">✕ NO SUPERA</span>`
+                                }
+                            </td>
+                        </tr>
+                    `;
+                }).join("");
+
+                const globalGrade = this.getLomloeGrade(totalCorrect, totalQuestions);
+                const today = new Date().toLocaleDateString("es-ES", { year: "numeric", month: "long", day: "numeric" });
+
+                banner.innerHTML = `
+                    <div>
+                        <p class="text-xs uppercase font-bold text-slate-500">Aspirante a Héroe / Alumnado</p>
+                        <p class="text-lg sm:text-xl font-extrabold text-slate-900">${this.state.studentName || "Aspirante Invitado/a"}</p>
+                        <p class="text-xs font-semibold text-slate-600">Nivel: ${this.state.studentGroup} · Fecha: ${today}</p>
+                    </div>
+                    <div class="flex flex-wrap gap-3 items-center">
+                        <div class="text-center bg-white px-3.5 py-2 rounded-xl border border-slate-300">
+                            <p class="text-[11px] font-bold text-slate-500">Puntuación Global</p>
+                            <p class="text-lg font-extrabold text-slate-900">${totalCorrect} / ${totalQuestions}</p>
+                        </div>
+                        <div class="text-center bg-white px-3.5 py-2 rounded-xl border border-slate-300">
+                            <p class="text-[11px] font-bold text-slate-500">Criterios Superados</p>
+                            <p class="text-lg font-extrabold text-blue-700">${passedOfficialCriteria} / ${criteriaBreakdown.length}</p>
+                        </div>
+                        <div class="text-center bg-white px-3.5 py-2 rounded-xl border border-slate-300">
+                            <p class="text-[11px] font-bold text-slate-500">Misiones Superadas</p>
+                            <p class="text-lg font-extrabold text-emerald-700">${passedMissionsCount} / ${CURRICULUM_DATA.length}</p>
+                        </div>
+                    </div>
+                `;
+
+                const allCriteriaPassed = passedOfficialCriteria === criteriaBreakdown.length && totalAnswered === totalQuestions;
+                verdict.className = `mt-6 rounded-2xl p-5 border-2 border-slate-900 ${globalGrade.passed ? "bg-emerald-50" : "bg-amber-50"}`;
+                verdict.innerHTML = `
+                    <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+                        <div>
+                            <h4 class="font-extrabold text-base sm:text-lg text-slate-900">
+                                Dictamen Curricular (Mínimos Exigidos · Orden de 30 de mayo de 2023):
+                            </h4>
+                            <p class="text-sm text-slate-700 mt-1">
+                                ${allCriteriaPassed 
+                                    ? `¡ENHORABUENA, ${this.state.studentName.toUpperCase()}! Has superado TODOS los criterios de evaluación (CE 8.1, CE 8.2, CE 9.1 y CE 9.2) y alcanzado plenamente los mínimos exigidos para 6º de Educación Primaria en Andalucía con calificación global de <strong>${globalGrade.label}</strong>. ¡Plus Ultra!`
+                                    : globalGrade.passed
+                                        ? `Has alcanzado los mínimos exigidos a nivel global (<strong>${globalGrade.label}</strong>, ${Math.round(globalGrade.pct)}%), superando ${passedOfficialCriteria} de ${criteriaBreakdown.length} criterios de evaluación. Completa o refuerza las misiones pendientes para dominar el 100% del currículo.`
+                                        : `Has completado ${totalAnswered} de ${totalQuestions} retos (${totalCorrect} aciertos). Aún no alcanzas los mínimos exigidos (≥50% en cada criterio de evaluación). Utiliza las pistas tácticas DUA y repite las misiones para conseguir tus Diplomas de Héroe.`
+                                }
+                            </p>
+                        </div>
+                        <div class="shrink-0 text-center bg-white px-4 py-3 rounded-2xl comic-border-sm">
+                            <p class="text-[11px] font-bold uppercase text-slate-500">Valoración Global</p>
+                            <p class="font-extrabold text-base text-slate-900">${globalGrade.label}</p>
+                        </div>
+                    </div>
+                `;
+
+                modal.classList.remove("hidden");
+            }
+
+            closeReport() {
+                document.getElementById("report-modal").classList.add("hidden");
+            }
+
+            downloadReportTxt() {
+                let totalQuestions = 0;
+                let totalCorrect = 0;
+                let lines = [
+                    "======================================================================",
+                    "INFORME OFICIAL DE EVALUACIÓN COMPETENCIAL - ACADEMIA U.A.",
+                    "Área: Lengua Castellana y Literatura (Verbos, Léxico y Poesía - 6º EP)",
+                    "Normativa: Orden de 30 de mayo de 2023 (Andalucía) · Enfoque DUA",
+                    "Creada por Carlos H. González Ortega (profesaurio)",
+                    "======================================================================",
+                    `Alumnado: ${this.state.studentName || "Aspirante"}`,
+                    `Curso: ${this.state.studentGroup}`,
+                    `Fecha: ${new Date().toLocaleDateString("es-ES")}`,
+                    "----------------------------------------------------------------------",
+                    "1. EVALUACIÓN POR CRITERIOS DE EVALUACIÓN (ORDEN 30 DE MAYO DE 2023):",
+                    ""
+                ];
+
+                const criteriaBreakdown = this.computeCriteriaBreakdown();
+                criteriaBreakdown.forEach(crit => {
+                    const grade = this.getLomloeGrade(crit.totalCorrect, crit.totalQuestions);
+                    lines.push(`* ${crit.code} (${crit.ce}): ${crit.totalCorrect}/${crit.totalQuestions} (${Math.round(grade.pct)}%) -> ${grade.label} [${grade.passed ? "SUPERA MÍNIMOS" : "NO SUPERA MÍNIMOS"}]`);
+                });
+
+                lines.push("");
+                lines.push("----------------------------------------------------------------------");
+                lines.push("2. DESGLOSE POR MISIONES Y SABERES BÁSICOS:");
+                lines.push("");
+
+                CURRICULUM_DATA.forEach(mod => {
+                    const res = this.state.results[mod.id];
+                    const grade = this.getLomloeGrade(res.correct, mod.questions.length);
+                    totalQuestions += mod.questions.length;
+                    totalCorrect += res.correct;
+                    lines.push(`* ${mod.title}`);
+                    lines.push(`  - Saber Básico (${mod.saberCode}): ${mod.saberDesc}`);
+                    lines.push(`  - Competencia y Criterios: ${mod.ceCode} / ${mod.criterioCode}`);
+                    lines.push(`  - Resultado: ${res.correct}/${mod.questions.length} (${Math.round(grade.pct)}%) -> ${grade.label}`);
+                    lines.push(`  - Mínimos exigidos (>=50%): ${grade.passed ? "SUPERADO" : "NO SUPERADO"}`);
+                    lines.push("");
+                });
+
+                const globalGrade = this.getLomloeGrade(totalCorrect, totalQuestions);
+                lines.push("======================================================================");
+                lines.push(`RESUMEN GLOBAL: ${totalCorrect}/${totalQuestions} aciertos (${Math.round(globalGrade.pct)}%)`);
+                lines.push(`CALIFICACIÓN CUALITATIVA LOMLOE: ${globalGrade.label}`);
+                lines.push(`ALCANCE DE MÍNIMOS EXIGIDOS: ${globalGrade.passed ? "SÍ SUPERA LOS MÍNIMOS" : "NO ALCANZA AÚN LOS MÍNIMOS"}`);
+                lines.push("======================================================================");
+
+                const blob = new Blob([lines.join("\n")], { type: "text/plain;charset=utf-8" });
+                const url = URL.createObjectURL(blob);
+                const a = document.createElement("a");
+                a.href = url;
+                a.download = `Informe_Lengua_UA_6EP_${(this.state.studentName || "Alumno").replace(/\s+/g, "_")}.txt`;
+                document.body.appendChild(a);
+                a.click();
+                document.body.removeChild(a);
+                URL.revokeObjectURL(url);
+            }
+
+            // =========================================================================
+            // RENDERIZADO DE VISTAS
+            // =========================================================================
+            render() {
+                const container = document.getElementById("main-container");
+                if (!container) return;
+
+                if (this.state.currentView === "welcome") {
+                    container.innerHTML = this.renderWelcomeView();
+                } else if (this.state.currentView === "dashboard") {
+                    container.innerHTML = this.renderDashboardView();
+                } else if (this.state.currentView === "quiz") {
+                    container.innerHTML = this.renderQuizView();
+                } else if (this.state.currentView === "module_summary") {
+                    container.innerHTML = this.renderModuleSummaryView();
+                }
+            }
+
+            renderWelcomeView() {
+                return `
+                    <div class="max-w-4xl mx-auto animate-pop">
+                        <div class="bg-white rounded-3xl comic-border overflow-hidden">
+                            <!-- Cabecera Heroica -->
+                            <div class="bg-gradient-to-r from-emerald-500 via-teal-500 to-blue-600 p-6 sm:p-10 text-white relative halftone-bg border-b-4 border-slate-900">
+                                <div class="flex flex-col md:flex-row items-center gap-6">
+                                    <!-- Ilustración Escudo U.A. Plus Ultra -->
+                                    <div class="w-32 h-32 sm:w-40 sm:h-40 bg-amber-400 rounded-3xl comic-border flex items-center justify-center shrink-0 animate-energy p-3">
+                                        <svg viewBox="0 0 120 120" class="w-full h-full">
+                                            <polygon points="60,6 75,38 110,43 85,68 91,103 60,86 29,103 35,68 10,43 45,38" fill="#ef4444" stroke="#0f172a" stroke-width="5" stroke-linejoin="round"/>
+                                            <text x="60" y="68" text-anchor="middle" font-family="Bangers, sans-serif" font-size="30" fill="#ffffff" stroke="#0f172a" stroke-width="1.5">U.A.</text>
+                                        </svg>
+                                    </div>
+                                    <div class="text-center md:text-left">
+                                        <span class="inline-block bg-slate-950 text-amber-400 font-extrabold text-xs uppercase tracking-widest px-3 py-1 rounded-full mb-2">
+                                            CEIP de Andalucía · 6º Educación Primaria
+                                        </span>
+                                        <h1 class="font-comic text-4xl sm:text-6xl text-white comic-title leading-none">
+                                            ¡DOMINA EL VERBO, EL LÉXICO Y LA POESÍA!
+                                        </h1>
+                                        <p class="mt-3 text-base sm:text-lg font-semibold text-white/95 max-w-xl">
+                                            Completa las 7 misiones oficiales de la Clase 1-A (70 retos), consigue tus <strong>Diplomas de Misión Superada</strong> y genera tu Informe LOMLOE.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Formulario de Registro de Aspirante -->
+                            <div class="p-6 sm:p-8">
+                                <form onsubmit="app.startAcademy(event)" class="max-w-xl mx-auto space-y-5">
+                                    <div id="inline-toast" class="hidden bg-amber-100 border-2 border-amber-500 text-amber-950 font-bold px-4 py-3 rounded-xl text-sm"></div>
+                                    
+                                    <div>
+                                        <label for="input-hero-name" class="block font-extrabold text-slate-900 text-base mb-1.5">
+                                            1. Nombre y apellidos del Aspirante a Héroe/Heroína:
+                                        </label>
+                                        <input type="text" id="input-hero-name" value="${this.state.studentName}" placeholder="Ej. Izuku Midoriya / Lucía Fernández"
+                                            class="w-full px-4 py-3.5 rounded-2xl border-3 border-slate-900 text-lg font-bold focus:outline-none focus:ring-4 focus:ring-amber-300 bg-slate-50" required>
+                                    </div>
+
+                                    <div>
+                                        <label for="input-hero-group" class="block font-extrabold text-slate-900 text-base mb-1.5">
+                                            2. Clase / Grupo en tu CEIP:
+                                        </label>
+                                        <input type="text" id="input-hero-group" value="${this.state.studentGroup}" placeholder="Ej. 6º A"
+                                            class="w-full px-4 py-3 rounded-2xl border-2 border-slate-900 text-base font-semibold focus:outline-none focus:ring-4 focus:ring-amber-300 bg-slate-50">
+                                    </div>
+
+                                    <!-- Principios DUA Destacados -->
+                                    <div class="bg-blue-50 border-2 border-blue-300 rounded-2xl p-4 flex items-start gap-3">
+                                        <div class="bg-blue-600 text-white font-extrabold px-2.5 py-1 rounded-lg text-xs shrink-0 mt-0.5">DUA</div>
+                                        <p class="text-xs sm:text-sm text-slate-700 font-medium">
+                                            <strong>Diseño Universal para el Aprendizaje:</strong> Incluye lectura en voz alta automática, modo de <em>Lectura Fácil / Alto Contraste</em>, pistas tácticas y retroalimentación explicativa en cada error.
+                                        </p>
+                                    </div>
+
+                                    <button type="submit" class="w-full comic-btn bg-amber-400 hover:bg-amber-300 text-slate-950 font-comic text-2xl sm:text-3xl py-4 rounded-2xl tracking-wider uppercase">
+                                        ¡COMENZAR ENTRENAMIENTO PLUS ULTRA!
+                                    </button>
+                                </form>
+
+                                <div class="mt-6 pt-4 border-t border-slate-200 text-center">
+                                    <p class="text-xs sm:text-sm text-slate-600 font-semibold">
+                                        Creada por <span class="text-slate-900 font-extrabold">Carlos H. González Ortega (profesaurio)</span> · Orden de 30 de mayo de 2023 (Andalucía).
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            }
+
+            renderDashboardView() {
+                let totalQ = 0;
+                let totalCorrect = 0;
+                let totalAnswered = 0;
+                let diplomasCount = 0;
+
+                CURRICULUM_DATA.forEach(m => {
+                    totalQ += m.questions.length;
+                    const res = this.state.results[m.id];
+                    totalCorrect += res.correct;
+                    totalAnswered += res.answered;
+                    if (res.answered > 0 && res.correct >= 5) diplomasCount++;
+                });
+
+                const globalPct = Math.round((totalCorrect / totalQ) * 100);
+                let heroRank = "Aspirante de 1º Año";
+                if (globalPct >= 90) heroRank = "Símbolo de la Paz (Rango S)";
+                else if (globalPct >= 70) heroRank = "Héroe Profesional (Rango A)";
+                else if (globalPct >= 50) heroRank = "Licencia Provisional (Rango B)";
+                else if (totalAnswered > 0) heroRank = "Cadete en Entrenamiento (Rango C)";
+
+                const cardsHtml = CURRICULUM_DATA.map((mod, idx) => {
+                    const res = this.state.results[mod.id];
+                    const qLen = mod.questions.length;
+                    const pct = Math.round((res.correct / qLen) * 100);
+                    const grade = this.getLomloeGrade(res.correct, qLen);
+                    const hasDiploma = res.answered > 0 && grade.passed;
+
+                    return `
+                        <div class="bg-white rounded-3xl comic-border p-5 flex flex-col justify-between transition hover:-translate-y-1 relative overflow-hidden">
+                            ${hasDiploma ? `
+                                <div class="absolute top-3 right-3 bg-amber-400 text-slate-950 border-2 border-slate-900 rounded-full px-2.5 py-0.5 text-[11px] font-extrabold shadow-sm flex items-center gap-1">
+                                    🏅 Diploma
+                                </div>
+                            ` : ""}
+
+                            <div>
+                                <!-- Cabecera de tarjeta -->
+                                <div class="flex flex-wrap items-center gap-1.5 mb-3 pr-16">
+                                    <span class="${mod.badgeBg} text-white text-xs font-extrabold px-2.5 py-0.5 rounded-full border-2 border-slate-900">
+                                        ${mod.ceCode} · ${mod.criterioCode}
+                                    </span>
+                                    <span class="text-[11px] font-extrabold text-slate-700 bg-slate-100 px-2 py-0.5 rounded-lg border border-slate-300">
+                                        ${mod.saberCode}
+                                    </span>
+                                </div>
+
+                                <div class="flex items-center gap-3.5">
+                                    <div class="w-16 h-16 shrink-0">
+                                        ${mod.heroSvg}
+                                    </div>
+                                    <div>
+                                        <h3 class="font-comic text-2xl text-slate-900 leading-tight">${mod.title}</h3>
+                                        <p class="text-xs font-extrabold text-slate-500 uppercase tracking-wide">${mod.heroName}</p>
+                                    </div>
+                                </div>
+
+                                <p class="text-xs sm:text-sm text-slate-700 mt-3 font-medium">
+                                    ${mod.saberDesc}
+                                </p>
+                            </div>
+
+                            <div class="mt-5 pt-4 border-t-2 border-slate-100">
+                                <!-- Barra de energía / progreso -->
+                                <div class="flex justify-between text-xs font-extrabold mb-1">
+                                    <span>Energía Plus Ultra: ${res.correct}/${qLen}</span>
+                                    <span>${pct}%</span>
+                                </div>
+                                <div class="w-full h-3.5 bg-slate-200 rounded-full border-2 border-slate-900 overflow-hidden mb-3">
+                                    <div class="h-full ${mod.badgeBg} transition-all duration-500" style="width: ${pct}%"></div>
+                                </div>
+
+                                <div class="flex items-center justify-between gap-2 flex-wrap">
+                                    <span class="text-xs font-bold px-2.5 py-1 rounded-lg border ${res.answered === 0 ? 'bg-slate-100 text-slate-600 border-slate-300' : grade.color}">
+                                        ${res.answered === 0 ? "10 retos" : grade.label}
+                                    </span>
+
+                                    <div class="flex items-center gap-1.5">
+                                        ${hasDiploma ? `
+                                            <button onclick="app.viewDiplomaFromDashboard(${idx})" title="Ver Diploma de Misión Superada"
+                                                class="bg-amber-100 hover:bg-amber-200 text-amber-950 font-extrabold px-2.5 py-2 rounded-xl text-xs border-2 border-slate-900">
+                                                🏅 Diploma
+                                            </button>
+                                        ` : ""}
+                                        <button onclick="app.startModule(${idx})"
+                                            class="comic-btn bg-amber-400 hover:bg-amber-300 text-slate-950 font-extrabold px-3.5 py-2 rounded-xl text-xs sm:text-sm">
+                                            ${res.answered === 0 ? "¡Entrenar!" : res.completed ? "Repetir" : "Continuar"}
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    `;
+                }).join("");
+
+                return `
+                    <div class="space-y-6 animate-pop">
+                        <!-- Panel Superior de Estado del Héroe -->
+                        <div class="bg-white rounded-3xl comic-border p-5 sm:p-6 flex flex-col lg:flex-row items-center justify-between gap-6">
+                            <div class="flex items-center gap-4">
+                                <div class="w-16 h-16 sm:w-20 sm:h-20 bg-emerald-500 rounded-2xl comic-border-sm flex items-center justify-center text-white font-comic text-3xl sm:text-4xl shrink-0">
+                                    1-A
+                                </div>
+                                <div>
+                                    <div class="flex flex-wrap items-center gap-2">
+                                        <h1 class="font-comic text-3xl sm:text-4xl text-slate-900 leading-none">
+                                            ¡HOLA, ${this.state.studentName.toUpperCase()}!
+                                        </h1>
+                                        <span class="bg-amber-300 border-2 border-slate-900 text-slate-950 text-xs font-extrabold px-2.5 py-0.5 rounded-full">
+                                            ${heroRank}
+                                        </span>
+                                    </div>
+                                    <p class="text-xs sm:text-sm text-slate-600 font-semibold mt-1">
+                                        Curso: ${this.state.studentGroup} · Diplomas obtenidos: <strong>${diplomasCount} de ${CURRICULUM_DATA.length}</strong> (mínimo ≥5/10 por misión).
+                                    </p>
+                                </div>
+                            </div>
+
+                            <!-- Indicador Global -->
+                            <div class="w-full lg:w-auto flex flex-col sm:flex-row items-center gap-4 bg-slate-100 p-4 rounded-2xl border-2 border-slate-900">
+                                <div class="text-center sm:text-left">
+                                    <p class="text-xs font-extrabold uppercase text-slate-500">Progreso Global (70 Retos)</p>
+                                    <p class="text-2xl font-extrabold text-slate-900">${totalCorrect} / ${totalQ} <span class="text-sm font-bold text-emerald-700">(${globalPct}%)</span></p>
+                                </div>
+                                <div class="flex flex-wrap justify-center gap-2">
+                                    <button onclick="app.openReport()" class="comic-btn bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-extrabold px-4 py-2.5 rounded-xl text-xs sm:text-sm">
+                                        Ver Informe Oficial
+                                    </button>
+                                    <button id="btn-reset-confirm" onclick="app.resetAllProgress()" class="bg-slate-200 hover:bg-slate-300 text-slate-700 font-bold px-3 py-2.5 rounded-xl text-xs border border-slate-400 transition">
+                                        Reiniciar entrenamiento
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Cuadrícula de 7 Misiones Curriculares -->
+                        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                            ${cardsHtml}
+                        </div>
+                    </div>
+                `;
+            }
+
+            viewDiplomaFromDashboard(moduleIdx) {
+                this.state.activeModuleIndex = moduleIdx;
+                this.state.currentView = "module_summary";
+                this.render();
+            }
+
+            renderQuizView() {
+                const mod = CURRICULUM_DATA[this.state.activeModuleIndex];
+                const qIdx = this.state.currentQuestionIndex;
+                const qObj = mod.questions[qIdx];
+                const totalQ = mod.questions.length;
+                const progressPct = Math.round(((qIdx + (this.state.selectedOption !== null ? 1 : 0)) / totalQ) * 100);
+                const letters = ["A", "B", "C", "D"];
+
+                const optionsHtml = this.state.shuffledOptions.map((opt, idx) => {
+                    let btnStyle = "bg-white hover:bg-amber-50 text-slate-900";
+                    let badgeStyle = "bg-slate-900 text-white";
+                    let statusIcon = "";
+
+                    if (this.state.selectedOption !== null) {
+                        if (opt.isCorrect) {
+                            btnStyle = "bg-emerald-100 border-emerald-700 text-emerald-950 ring-4 ring-emerald-300";
+                            badgeStyle = "bg-emerald-600 text-white";
+                            statusIcon = `<span class="ml-auto font-extrabold text-emerald-700 text-sm sm:text-base">✓ ¡Correcto!</span>`;
+                        } else if (idx === this.state.selectedOption) {
+                            btnStyle = "bg-rose-100 border-rose-700 text-rose-950 ring-4 ring-rose-200";
+                            badgeStyle = "bg-rose-600 text-white";
+                            statusIcon = `<span class="ml-auto font-extrabold text-rose-800 text-xs sm:text-sm">✕ Incorrecto</span>`;
+                        } else {
+                            btnStyle = "bg-slate-100 text-slate-400 opacity-70";
+                        }
+                    }
+
+                    return `
+                        <button onclick="app.selectAnswer(${idx})" ${this.state.selectedOption !== null ? "disabled" : ""}
+                            class="w-full text-left p-4 rounded-2xl comic-border-sm flex items-center gap-3.5 transition ${btnStyle}">
+                            <span class="w-9 h-9 rounded-xl ${badgeStyle} font-extrabold flex items-center justify-center shrink-0 text-base">
+                                ${letters[idx]}
+                            </span>
+                            <span class="font-bold text-base sm:text-lg leading-snug">${opt.text}</span>
+                            ${statusIcon}
+                        </button>
+                    `;
+                }).join("");
+
+                let feedbackHtml = "";
+                if (this.state.selectedOption !== null) {
+                    const isRight = this.state.shuffledOptions[this.state.selectedOption].isCorrect;
+                    feedbackHtml = `
+                        <div class="mt-6 rounded-2xl p-5 border-3 ${isRight ? "bg-emerald-50 border-emerald-600" : "bg-rose-50 border-rose-600"} animate-pop">
+                            <div class="flex items-start gap-3">
+                                <div class="w-10 h-10 rounded-xl ${isRight ? "bg-emerald-500 text-slate-950" : "bg-rose-600 text-white"} font-comic text-2xl flex items-center justify-center shrink-0 border-2 border-slate-900">
+                                    ${isRight ? "★" : "!"}
+                                </div>
+                                <div class="flex-grow">
+                                    <h4 class="font-extrabold text-base sm:text-lg ${isRight ? "text-emerald-900" : "text-rose-950"}">
+                                        ${isRight ? "¡GOLPE PLUS ULTRA! Respuesta acertada" : "¡ANALICEMOS EL ERROR PARA APRENDER!"}
+                                    </h4>
+                                    <p class="text-sm sm:text-base text-slate-800 mt-1 font-medium leading-relaxed">
+                                        ${qObj.feedback}
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="mt-4 flex flex-wrap items-center justify-between gap-2">
+                                <button onclick="app.speak('${qObj.feedback.replace(/'/g, "\\'")}', true)"
+                                    class="bg-white hover:bg-slate-100 text-slate-800 font-bold px-3 py-2 rounded-xl text-xs border border-slate-400">
+                                    🔊 Escuchar explicación
+                                </button>
+                                <button onclick="app.nextQuestion()" class="comic-btn bg-slate-900 hover:bg-slate-800 text-amber-400 font-extrabold px-6 py-3 rounded-xl text-sm sm:text-base flex items-center gap-2 ml-auto">
+                                    <span>${qIdx + 1 < totalQ ? "Siguiente Reto" : "Finalizar Misión y Ver Diploma"}</span>
+                                    <span>➔</span>
+                                </button>
+                            </div>
+                        </div>
+                    `;
+                }
+
+                return `
+                    <div class="max-w-3xl mx-auto animate-pop">
+                        <!-- Barra superior de la misión -->
+                        <div class="flex items-center justify-between gap-3 mb-4">
+                            <button onclick="app.goHome()" class="bg-white hover:bg-slate-100 text-slate-900 font-extrabold px-3.5 py-2 rounded-xl comic-border-sm text-xs sm:text-sm flex items-center gap-1.5">
+                                ← Volver a Misiones
+                            </button>
+                            <div class="flex items-center gap-2">
+                                <span class="${mod.badgeBg} text-white text-xs font-extrabold px-3 py-1 rounded-full border-2 border-slate-900">
+                                    ${mod.ceCode} · ${mod.criterioCode}
+                                </span>
+                            </div>
+                        </div>
+
+                        <!-- Tarjeta Principal del Quiz -->
+                        <div class="bg-white rounded-3xl comic-border overflow-hidden">
+                            <!-- Cabecera con héroe y barra de progreso -->
+                            <div class="bg-slate-900 text-white p-4 sm:p-5 flex items-center justify-between gap-4">
+                                <div class="flex items-center gap-3">
+                                    <div class="w-12 h-12 shrink-0">${mod.heroSvg}</div>
+                                    <div>
+                                        <h2 class="font-comic text-2xl sm:text-3xl text-amber-400 leading-none">${mod.title}</h2>
+                                        <p class="text-xs text-slate-300 font-semibold mt-0.5">Reto ${qIdx + 1} de ${totalQ} · ${mod.heroName}</p>
+                                    </div>
+                                </div>
+                                <div class="text-right">
+                                    <span class="font-extrabold text-sm sm:text-base text-emerald-400">${progressPct}%</span>
+                                </div>
+                            </div>
+
+                            <!-- Barra visual de progreso -->
+                            <div class="w-full h-2.5 bg-slate-200 border-b-2 border-slate-900">
+                                <div class="h-full ${mod.badgeBg} transition-all duration-300" style="width: ${progressPct}%"></div>
+                            </div>
+
+                            <!-- Cuerpo de la pregunta -->
+                            <div class="p-5 sm:p-8">
+                                <!-- Controles DUA de apoyo en la pregunta -->
+                                <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+                                    <button onclick="app.speak('${qObj.q.replace(/'/g, "\\'")}', true)"
+                                        class="bg-blue-100 hover:bg-blue-200 text-blue-900 font-bold px-3 py-1.5 rounded-xl text-xs sm:text-sm flex items-center gap-1.5 border border-blue-300 transition">
+                                        🔊 Escuchar pregunta
+                                    </button>
+
+                                    <button onclick="app.toggleHint()"
+                                        class="bg-amber-100 hover:bg-amber-200 text-amber-950 font-bold px-3 py-1.5 rounded-xl text-xs sm:text-sm flex items-center gap-1.5 border border-amber-400 transition">
+                                        💡 ${this.state.showHint ? "Ocultar Pista DUA" : "Pedir Pista Táctica (DUA)"}
+                                    </button>
+                                </div>
+
+                                <!-- Pista DUA desplegable -->
+                                ${this.state.showHint ? `
+                                    <div class="mb-5 bg-amber-50 border-l-4 border-amber-500 p-3.5 rounded-r-xl text-xs sm:text-sm text-amber-950 font-semibold animate-pop">
+                                        <strong>💡 Pista de entrenamiento:</strong> ${qObj.hint}
+                                    </div>
+                                ` : ""}
+
+                                <!-- Enunciado -->
+                                <h3 class="text-lg sm:text-2xl font-extrabold text-slate-900 leading-snug mb-6">
+                                    ${qObj.q}
+                                </h3>
+
+                                <!-- 4 Opciones de Respuesta -->
+                                <div class="space-y-3">
+                                    ${optionsHtml}
+                                </div>
+
+                                <!-- Retroalimentación tras responder -->
+                                ${feedbackHtml}
+                            </div>
+                        </div>
+                    </div>
+                `;
+            }
+
+            renderModuleSummaryView() {
+                const modIdx = this.state.activeModuleIndex;
+                const mod = CURRICULUM_DATA[modIdx];
+                const res = this.state.results[mod.id];
+                const totalQ = mod.questions.length;
+                const grade = this.getLomloeGrade(res.correct, totalQ);
+                const today = new Date().toLocaleDateString("es-ES", { year: "numeric", month: "long", day: "numeric" });
+
+                if (grade.passed) {
+                    // DIPLOMA OFICIAL DE MISIÓN SUPERADA
+                    return `
+                        <div class="max-w-3xl mx-auto animate-pop">
+                            <div id="diploma-printable" class="diploma-pattern rounded-3xl comic-border p-4 sm:p-6">
+                                <!-- Marco interior ornamental tipo pergamino heroico -->
+                                <div class="border-4 border-double border-amber-600 rounded-2xl bg-white/95 p-6 sm:p-10 text-center relative overflow-hidden">
+                                    
+                                    <!-- Cabecera Oficial U.A. -->
+                                    <div class="flex flex-col items-center">
+                                        <div class="w-20 h-20 bg-amber-400 rounded-2xl comic-border-sm flex items-center justify-center mb-3 animate-medal">
+                                            <svg viewBox="0 0 64 64" class="w-12 h-12" fill="none">
+                                                <path d="M32 4L40 20L58 23L45 36L48 54L32 45L16 54L19 36L6 23L24 20L32 4Z" fill="#ef4444" stroke="#0f172a" stroke-width="4" stroke-linejoin="round"/>
+                                                <text x="32" y="36" text-anchor="middle" font-family="Bangers, sans-serif" font-size="16" fill="#ffffff">U.A.</text>
+                                            </svg>
+                                        </div>
+                                        <span class="text-xs font-extrabold uppercase tracking-widest text-amber-800 bg-amber-100 border border-amber-400 px-3 py-1 rounded-full">
+                                            Academia de Héroes U.A. · CEIP de Andalucía (6º EP)
+                                        </span>
+                                        <h1 class="font-comic text-4xl sm:text-6xl text-slate-900 mt-3 tracking-wide leading-none">
+                                            DIPLOMA DE MISIÓN SUPERADA
+                                        </h1>
+                                        <p class="text-xs sm:text-sm font-bold text-slate-500 uppercase tracking-wider mt-1">
+                                            Certificado Oficial de Entrenamiento Lingüístico · ¡Plus Ultra!
+                                        </p>
+                                    </div>
+
+                                    <!-- Cuerpo del Diploma -->
+                                    <div class="my-6 py-5 border-y-2 border-amber-300">
+                                        <p class="text-sm sm:text-base text-slate-600 font-semibold">
+                                            La dirección de la Academia U.A. otorga el presente reconocimiento a:
+                                        </p>
+                                        <p class="font-comic text-3xl sm:text-5xl text-blue-800 my-2 tracking-wide">
+                                            ${this.state.studentName.toUpperCase()}
+                                        </p>
+                                        <p class="text-xs sm:text-sm font-bold text-slate-500">
+                                            Grupo: ${this.state.studentGroup}
+                                        </p>
+
+                                        <p class="text-sm sm:text-base text-slate-700 font-medium mt-4 max-w-xl mx-auto">
+                                            Por haber superado con éxito los retos de la <strong class="text-slate-900">${mod.title}</strong> bajo la instrucción de <em>${mod.heroName}</em>, demostrando el dominio del saber básico <strong class="text-slate-900">${mod.saberCode}</strong>.
+                                        </p>
+
+                                        <!-- Cajas de Méritos y Criterios -->
+                                        <div class="mt-5 grid grid-cols-1 sm:grid-cols-3 gap-3 max-w-2xl mx-auto text-left">
+                                            <div class="bg-slate-50 p-3 rounded-xl border border-slate-300 text-center">
+                                                <p class="text-[11px] font-bold uppercase text-slate-500">Puntuación</p>
+                                                <p class="text-xl font-extrabold text-slate-900">${res.correct} / ${totalQ} (${Math.round(grade.pct)}%)</p>
+                                            </div>
+                                            <div class="bg-emerald-50 p-3 rounded-xl border border-emerald-400 text-center">
+                                                <p class="text-[11px] font-bold uppercase text-emerald-700">Calificación LOMLOE</p>
+                                                <p class="text-sm font-extrabold text-emerald-900 mt-1">${grade.label}</p>
+                                            </div>
+                                            <div class="bg-blue-50 p-3 rounded-xl border border-blue-400 text-center">
+                                                <p class="text-[11px] font-bold uppercase text-blue-700">Criterio Superado</p>
+                                                <p class="text-sm font-extrabold text-blue-900 mt-1">${mod.ceCode} (${mod.criterioCode})</p>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Firmas y Sello -->
+                                    <div class="flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-600 px-2">
+                                        <div class="text-center sm:text-left">
+                                            <p class="font-bold text-slate-800">Fecha: ${today}</p>
+                                            <p>Normativa: Orden de 30 de mayo de 2023 (Andalucía)</p>
+                                            <p class="mt-0.5 text-[11px] text-slate-500">Creada por Carlos H. González Ortega (profesaurio)</p>
+                                        </div>
+                                        <div class="flex items-center gap-3">
+                                            <div class="w-14 h-14 shrink-0">${mod.heroSvg}</div>
+                                            <div class="text-left border-l-2 border-slate-300 pl-3">
+                                                <p class="font-comic text-lg text-red-600 leading-none">SELLO PLUS ULTRA</p>
+                                                <p class="font-extrabold text-slate-900">Mínimos Exigidos Superados</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Botones de Acción del Diploma -->
+                            <div class="no-print mt-6 flex flex-wrap justify-center gap-3">
+                                <button onclick="app.printSection('printing-diploma')" class="comic-btn bg-amber-400 hover:bg-amber-300 text-slate-950 font-extrabold px-5 py-3 rounded-xl text-sm flex items-center gap-2">
+                                    🖨️ Imprimir / Guardar Diploma PDF
+                                </button>
+                                <button onclick="app.downloadDiplomaTxt(${modIdx})" class="comic-btn bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-extrabold px-5 py-3 rounded-xl text-sm flex items-center gap-2">
+                                    📥 Descargar Diploma (.txt)
+                                </button>
+                                <button onclick="app.openReport()" class="comic-btn bg-blue-600 hover:bg-blue-500 text-white font-extrabold px-5 py-3 rounded-xl text-sm">
+                                    📄 Ver Informe LOMLOE
+                                </button>
+                                <button onclick="app.goHome()" class="comic-btn bg-white hover:bg-slate-100 text-slate-900 font-extrabold px-5 py-3 rounded-xl text-sm">
+                                    Elegir otra misión ➔
+                                </button>
+                            </div>
+                        </div>
+                    `;
+                }
+
+                // Pantalla de Refuerzo si no alcanza aún los 5 aciertos mínimos
+                return `
+                    <div class="max-w-2xl mx-auto animate-pop">
+                        <div class="bg-white rounded-3xl comic-border p-6 sm:p-8 text-center">
+                            <div class="w-24 h-24 mx-auto mb-4">
+                                ${mod.heroSvg}
+                            </div>
+                            <span class="inline-block bg-amber-500 text-slate-950 font-extrabold text-xs uppercase px-3 py-1 rounded-full border-2 border-slate-900">
+                                Entrenamiento en Proceso · ${mod.criterioCode}
+                            </span>
+                            <h2 class="font-comic text-4xl sm:text-5xl text-slate-900 mt-2">
+                                ¡CASI LO TIENES, ${this.state.studentName.toUpperCase()}!
+                            </h2>
+                            <p class="text-base font-bold text-slate-600 mt-1">${mod.title}</p>
+
+                            <div class="my-6 bg-slate-100 rounded-2xl p-5 border-2 border-slate-900 grid grid-cols-2 gap-4">
+                                <div>
+                                    <p class="text-xs font-extrabold uppercase text-slate-500">Aciertos Logrados</p>
+                                    <p class="text-3xl font-extrabold text-slate-900 mt-1">${res.correct} / ${totalQ}</p>
+                                    <p class="text-xs font-bold text-slate-600">(${Math.round(grade.pct)}%)</p>
+                                </div>
+                                <div>
+                                    <p class="text-xs font-extrabold uppercase text-slate-500">Meta para el Diploma</p>
+                                    <p class="mt-2 inline-block px-3 py-1 rounded-xl border font-extrabold text-xs sm:text-sm ${grade.color}">
+                                        ${grade.label}
+                                    </p>
+                                    <p class="text-xs font-bold mt-1 text-rose-700">
+                                        Necesitas al menos 5/10 (50%)
+                                    </p>
+                                </div>
+                            </div>
+
+                            <p class="text-sm text-slate-700 mb-6 font-medium">
+                                Recuerda que un verdadero héroe nunca se rinde. Usa las <strong>Pistas Tácticas DUA</strong> en cada pregunta y vuelve a intentarlo para desbloquear tu <strong>Diploma de Misión Superada</strong>.
+                            </p>
+
+                            <div class="flex flex-col sm:flex-row justify-center gap-3">
+                                <button onclick="app.startModule(${modIdx})" class="comic-btn bg-amber-400 hover:bg-amber-300 text-slate-950 font-extrabold px-6 py-3 rounded-xl text-sm sm:text-base">
+                                    ↻ Reintentar Misión y Conseguir Diploma
+                                </button>
+                                <button onclick="app.goHome()" class="comic-btn bg-white hover:bg-slate-100 text-slate-900 font-extrabold px-5 py-3 rounded-xl text-sm">
+                                    Volver al Panel de Misiones
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            }
+        }
+
+        let app;
+        window.onload = function() {
+            app = new AcademiaUAApp();
+        };
+    </script>
+</body>
+</html>
